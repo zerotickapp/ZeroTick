@@ -12,7 +12,7 @@ Kernel and scheduler tuning, 0.50 ms timer, GPU tweaks, ZeroMem standby-RAM clea
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 
-[**Download**](https://zerotick.app) · [Features](#features) · [Screenshots](#screenshots) · [Verify your download](#verify-your-download) · [FAQ](docs/FAQ.md) · [Türkçe](#türkçe)
+[**Download**](https://zerotick.app) · [Features](#features) · [Screenshots](#screenshots) · [Verify your download](#verify-your-download) · [FAQ](docs/FAQ.md) · [Türkçe](README.tr.md)
 
 <img src="docs/screenshots/01_dashboard_EN.png" alt="ZeroTick Optimizer dashboard" width="860">
 
@@ -95,10 +95,4 @@ All rights reserved. See [LICENSE](LICENSE) and the [terms](https://zerotick.app
 
 ## Türkçe
 
-**ZeroTick Optimizer**, Windows 10/11 için tam geri alınabilir düşük gecikme ve oyun optimizasyon aracıdır: çekirdek zamanlama, 0,50 ms zamanlayıcı, akıllı Standby RAM temizliği (ZeroMem), GPU ayarları ve Smart Game Mode. Yaptığı her değişiklik önce yedeklenir ve istediğiniz an geri alınabilir.
-
-- **İndirme:** yalnızca resmi site [zerotick.app](https://zerotick.app)
-- **Doğrulama:** indirdiğiniz dosyanın SHA-256 değerini yukarıdaki değerle karşılaştırın.
-- **Geri alma her zaman ücretsizdir.** Ayrıntılar için [SSS](docs/FAQ.md).
-- **Destek:** [Tartışmalar](https://github.com/zerotickapp/zerotick/discussions) ve [issue](https://github.com/zerotickapp/zerotick/issues/new/choose); e-posta support@zerotick.app
-- Uygulama kaynak kodu kapalıdır; bu depo belgeler, ekran görüntüleri ve sürüm bilgileri içindir.
+Türkçe README ve SSS için: [README.tr.md](README.tr.md) · [docs/FAQ.tr.md](docs/FAQ.tr.md)
