@@ -47,9 +47,9 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 |---|---|---|
 | ![FPS & Kernel](docs/screenshots/02_fps_kernel.png) | ![Privacy & Debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU & Display](docs/screenshots/04_gpu_display.png) |
 
-| Drivers | Gaming & Benchmark | ZeroMem |
+| Drivers | Gaming | ZeroMem |
 |---|---|---|
-| ![Drivers](docs/screenshots/05_drivers.png) | ![Gaming & Benchmark](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
+| ![Drivers](docs/screenshots/05_drivers.png) | ![Gaming](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
 
 | Tools & Maintenance |   |   |
 |---|---|---|

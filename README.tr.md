@@ -47,9 +47,9 @@
 |---|---|---|
 | ![FPS ve Kernel](docs/screenshots/02_fps_kernel.png) | ![Gizlilik ve Debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU ve Ekran](docs/screenshots/04_gpu_display.png) |
 
-| Sürücüler | Oyun ve Benchmark | ZeroMem |
+| Sürücüler | Oyun | ZeroMem |
 |---|---|---|
-| ![Sürücüler](docs/screenshots/05_drivers.png) | ![Oyun ve Benchmark](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
+| ![Sürücüler](docs/screenshots/05_drivers.png) | ![Oyun](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
 
 | Araçlar ve Bakım |   |   |
 |---|---|---|
