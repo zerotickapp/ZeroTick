@@ -51,9 +51,13 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 |---|---|---|
 | ![Drivers](docs/screenshots/05_drivers.png) | ![Gaming](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
 
-| Tools & Maintenance |   |   |
-|---|---|---|
-| ![Tools & Maintenance](docs/screenshots/08_tools.png) |   |   |
+<div align="center">
+
+**Tools &amp; Maintenance**
+
+<img src="docs/screenshots/08_tools.png" alt="Tools &amp; Maintenance" width="560">
+
+</div>
 
 
 ## Get ZeroTick

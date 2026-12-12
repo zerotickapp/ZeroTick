@@ -51,9 +51,13 @@
 |---|---|---|
 | ![Sürücüler](docs/screenshots/05_drivers.png) | ![Oyun](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
 
-| Araçlar ve Bakım |   |   |
-|---|---|---|
-| ![Araçlar ve Bakım](docs/screenshots/08_tools.png) |   |   |
+<div align="center">
+
+**Araçlar ve Bakım**
+
+<img src="docs/screenshots/08_tools.png" alt="Araçlar ve Bakım" width="560">
+
+</div>
 
 
 ## ZeroTick'i edinin
