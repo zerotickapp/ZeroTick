@@ -45,11 +45,16 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 
 | FPS & Kernel | Privacy & Debloat | GPU & Display |
 |---|---|---|
-| ![FPS and kernel settings](docs/screenshots/02_fps_kernel_1.png) | ![Privacy and debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU and display](docs/screenshots/04_gpu_display.png) |
+| ![FPS & Kernel](docs/screenshots/02_fps_kernel.png) | ![Privacy & Debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU & Display](docs/screenshots/04_gpu_display.png) |
 
-| Game Benchmark | ZeroMem & System Specs | Health Auditor |
+| Drivers | Gaming & Benchmark | ZeroMem |
 |---|---|---|
-| ![Game benchmark](docs/screenshots/06_game_benchmark_1.png) | ![ZeroMem and specs](docs/screenshots/07_zeromem_specs_1.png) | ![Health auditor](docs/screenshots/09_health_auditor.png) |
+| ![Drivers](docs/screenshots/05_drivers.png) | ![Gaming & Benchmark](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
+
+| Tools & Maintenance |   |   |
+|---|---|---|
+| ![Tools & Maintenance](docs/screenshots/08_tools.png) |   |   |
+
 
 ## Get ZeroTick
 

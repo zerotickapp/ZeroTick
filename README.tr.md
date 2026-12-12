@@ -45,11 +45,16 @@
 
 | FPS ve Kernel | Gizlilik ve Debloat | GPU ve Ekran |
 |---|---|---|
-| ![FPS ve kernel](docs/screenshots/02_fps_kernel_1.png) | ![Gizlilik ve debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU ve ekran](docs/screenshots/04_gpu_display.png) |
+| ![FPS ve Kernel](docs/screenshots/02_fps_kernel.png) | ![Gizlilik ve Debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU ve Ekran](docs/screenshots/04_gpu_display.png) |
 
-| Oyun Benchmark | ZeroMem ve Sistem Özellikleri | Sağlık Denetçisi |
+| Sürücüler | Oyun ve Benchmark | ZeroMem |
 |---|---|---|
-| ![Oyun benchmark](docs/screenshots/06_game_benchmark_1.png) | ![ZeroMem ve özellikler](docs/screenshots/07_zeromem_specs_1.png) | ![Sağlık denetçisi](docs/screenshots/09_health_auditor.png) |
+| ![Sürücüler](docs/screenshots/05_drivers.png) | ![Oyun ve Benchmark](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
+
+| Araçlar ve Bakım |   |   |
+|---|---|---|
+| ![Araçlar ve Bakım](docs/screenshots/08_tools.png) |   |   |
+
 
 ## ZeroTick'i edinin
 
