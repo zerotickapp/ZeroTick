@@ -5,16 +5,17 @@
 # ZeroTick Optimizer
 
 **Windows 10 / 11 için güvenli, tamamen geri alınabilir oyun ve düşük gecikme optimizasyon aracı.**
-Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici ve Smart Game Mode. Yapılan her değişiklik yedeklenir ve geri alınabilir.
+Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici ve Smart Game Mode. Yapılan her değişiklik önce yedeklenir ve geri alınabilir.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.0-1f6feb?style=for-the-badge)](https://github.com/zerotickapp/zerotick/releases)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.0.9-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
+[![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
 
-[**İndir**](https://zerotick.app) · [Özellikler](#özellikler) · [Ekran görüntüleri](#ekran-görüntüleri) · [İndirmeyi doğrula](#indirmeyi-doğrula) · [SSS](docs/FAQ.tr.md) · [English](README.md)
+[**İndir**](https://zerotick.app) · [Özellikler](#özellikler) · [Ekran görüntüleri](#ekran-görüntüleri) · [İndirmeyi doğrula](#indirmeyi-doğrula) · [SSS](docs/FAQ.tr.md) · [Değişiklikler](CHANGELOG.md) · [English](README.md)
 
-<img src="docs/screenshots/01_dashboard_EN.png" alt="ZeroTick Optimizer ana panel" width="860">
+<img src="docs/screenshots/tr/01_dashboard.png" alt="ZeroTick Optimizer ana panel" width="860">
 
 </div>
 
@@ -22,51 +23,60 @@
 
 ## Neden ZeroTick
 
-Çoğu "optimizer" yüzlerce ayarı değiştirir ve ne olduğunu bilmeden bırakır. ZeroTick bunun tersi bir fikirle yapıldı:
+Çoğu "optimizer" onlarca ayarı değiştirir ve ne olduğunu bilmeden bırakır. ZeroTick bunun tersi bir fikirle yapıldı:
 
-- **Uygulanmadan önce her değişikliği görürsünüz.** 62 ayarın her birinin araç ipucu, neye dokunduğunu söyler.
-- **Her zaman geri dönebilirsiniz.** Orijinal değerler önce kaydedilir ve geri alma araçları her modda ücretsizdir.
-- **Sisteminize saygı duyar.** Donanıma duyarlı profiller, anti-cheat'i gözeten varsayılanlar ve Hybrid profilde çalışmaya devam eden WSL2 / Docker.
+- **Uygulanmadan önce her değişikliği görürsünüz.** 79 ayarın her birinin araç ipucu, neye dokunduğunu söyler. Uygula'ya basmadan hiçbir şey değişmez.
+- **Her zaman geri dönebilirsiniz.** Orijinal değerler önce kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur.
+- **Sisteminize saygı duyar.** Profiller donanımınızı dikkate alır, varsayılanlar anti-cheat'i gözetir ve Hybrid profil WSL2 ile Docker'ın çalışmasını korur.
 
 ## Özellikler
 
 | | |
 |---|---|
-| **Atomic Rollback** | Kayıt defteri, servis, zamanlanmış görev, güç planı, ağ/DNS ve BCDEdit değişiklikleri kaydedilir ve doğrulanmış yedeklerden geri yüklenir. Güvenli Mod ile uyumlu bir kurtarma betiği dahildir. |
-| **62 incelenebilir ayar** | 29 FPS ve Kernel, 26 Gizlilik ve Debloat, 7 GPU ve Ekran. `Hybrid`, `Extreme` veya `Custom` profilini seçin. |
-| **ZeroMem** | Standby listesini yalnızca gerçekten gerektiğinde temizler, aktif oyun çalışma kümelerine dokunmaz. Canlı 0,50 ms timer servisi içerir. |
-| **Smart Game Mode** | Ön plan önceliği, anti-cheat'i gözeten işleyiş (Vanguard / EAC / FACEIT) ve arka plan uygulamaları için EcoQoS. |
-| **Oyun Benchmark** | Intel PresentMon ile FPS ve kare sürelerini ölçer, JSON / PNG rapor verir. |
-| **Teşhis araçları** | PCIe / WDDM durumu, RawInput fare hızı testi, ping testi, bozuk tweak tarayıcı, hayalet PnP taraması, USB topolojisi ve WHQL sürücü taraması. |
+| **Atomic Rollback** | Kayıt defteri, servis, zamanlanmış görev, güç planı, ağ/DNS ve BCDEdit değişiklikleri kaydedilir ve doğrulanmış yedeklerden geri yüklenir. `ZeroTick_Recovery.bat` Güvenli Mod'dan da çalışır. |
+| **79 incelenebilir ayar** | 29 FPS ve Kernel, 43 Gizlilik ve Debloat, 7 GPU ve Ekran ayarı. Üç mod altında toplanır: `Hybrid Core`, `Custom Matrix` ve `Extreme`. |
+| **ZeroMem** | Standby listesini yalnızca standby belleği yüksek ve boş RAM düşükken temizler, çalışan oyunların çalışma kümelerine dokunmaz. Canlı 0,50 ms timer kilidi ve bellek geçmişi grafiği içerir. |
+| **Smart Game Mode** | Ön plan önceliği, anti-cheat'i gözeten işleyiş (Vanguard, EAC, FACEIT) ve arka plan uygulamaları için EcoQoS. Bilgisayarınızdaki yüklü oyunları algılar. |
+| **Oyun Benchmark** | Intel PresentMon ile (salt okunur ETW, oyuna enjeksiyon yok) ortalama FPS, %1 low ve kare sürelerini ölçer. Önce ve Sonra ölçümünü karşılaştırır, JSON veya PNG kart olarak dışa aktarır. |
+| **Araçlar ve Bakım** | Disk temizliği, başlangıç yöneticisi, DISM / SFC onarımı, seçmeli UWP kaldırma, File Lock Unlocker, Drift Check, özel DNS, disk ve pil sağlığı, 30 günlük kararlılık geçmişi ve sistem raporu. |
+| **Teşhis araçları** | PCIe / WDDM / VRR durumu, 8000 Hz RawInput fare testi, canlı ping, Sleep(1) timer jitter, bozuk tweak tarayıcı, hayalet PnP taraması, USB XHCI topolojisi ve WHQL sürücü taraması. |
 | **Donanıma duyarlı** | Intel hibrit (P/E çekirdek), AMD X3D, dizüstü tespiti, NVIDIA / AMD / Intel GPU filtreleme. |
-| **Güvenli güncelleme** | Güncellemeler kullanılmadan önce SHA-256 ile doğrulanır. |
+| **İmzalı güncelleme** | Otomatik güncelleyici, bir şey kurmadan önce RSA-2048 imzasını ve kurulum dosyasının SHA-256 değerini doğrular. |
+| **Dört dil** | Türkçe, İngilizce, Rusça ve Çince. |
+
+### Modlar
+
+| Mod | Ne için |
+|---|---|
+| **Hybrid Core** | Dengeli ve temkinli set. Sanallaştırmayı (WSL2, Docker) açık tutar ve anti-cheat'i gözetir. |
+| **Custom Matrix** | Her ayarı kendiniz seçersiniz, her kalemin araç ipucu vardır. |
+| **Extreme** | Tüm FPS ve Kernel seti (MPO hariç), 0,50 ms timer ve ağ ayarları. VBS / HVCI ve hypervisor katmanını kapatır, bu yüzden geri alana kadar WSL2 ve Docker çalışmaz. |
+
+### Ücretsiz önizleme ve lisans
+
+Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, ZeroMem'i ve oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Tek seferlik ömür boyu lisans (1 PC), tüm optimizasyonları uygulama yeteneğini ve otomasyon özelliklerini açar. Güncel fiyat ve iade koşulları [zerotick.app](https://zerotick.app) adresinde.
 
 ## Ekran görüntüleri
 
 | FPS ve Kernel | Gizlilik ve Debloat | GPU ve Ekran |
 |---|---|---|
-| ![FPS ve Kernel](docs/screenshots/02_fps_kernel.png) | ![Gizlilik ve Debloat](docs/screenshots/03_privacy_debloat.png) | ![GPU ve Ekran](docs/screenshots/04_gpu_display.png) |
+| ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.png) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.png) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.png) |
 
-| Sürücüler | Oyun | ZeroMem |
+| Sürücüler | Oyun | Oyun Benchmark |
 |---|---|---|
-| ![Sürücüler](docs/screenshots/05_drivers.png) | ![Oyun](docs/screenshots/06_gaming.png) | ![ZeroMem](docs/screenshots/07_zeromem.png) |
+| ![Sürücüler](docs/screenshots/tr/05_drivers.png) | ![Oyun](docs/screenshots/tr/06_gaming.png) | ![Oyun Benchmark](docs/screenshots/tr/07_game_benchmark.png) |
 
-<div align="center">
-
-**Araçlar ve Bakım**
-
-<img src="docs/screenshots/08_tools.png" alt="Araçlar ve Bakım" width="560">
-
-</div>
-
+| ZeroMem | Araçlar ve Bakım |
+|---|---|
+| ![ZeroMem](docs/screenshots/tr/08_zeromem.png) | ![Araçlar ve Bakım](docs/screenshots/tr/09_tools.png) |
 
 ## ZeroTick'i edinin
 
-1. Kurulum dosyasını **[zerotick.app](https://zerotick.app)** adresinden indirin (tek resmi kaynak).
+1. Kurulum dosyasını **[zerotick.app](https://zerotick.app)** adresinden indirin, tek resmi kaynak burasıdır.
 2. [Hash'i doğrulayın](#indirmeyi-doğrula).
 3. `ZeroTick_Optimizer_Setup.exe` dosyasını çalıştırın.
 
-Ücretsiz önizleme ile tüm ayarları inceleyebilir, teşhis araçlarını, ZeroMem'i ve geri alma araçlarını kullanabilirsiniz. Lisans, tüm optimizasyonları uygulama yeteneğini açar. Güncel fiyat için web sitesine bakın.
+Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTick Optimizer**'ı kaldırın. Orijinal ayarlarınızın geri yüklenmesini istiyorsanız önce Atomic Rollback'i kullanın.
 
 ## İndirmeyi doğrula
 
@@ -76,13 +86,17 @@
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.0**:
+Sürüm **7.0.9** (Build 7.0.9.0, 4,40 MB):
 
 ```
-E7D67643ECC556B7C8CB7758D50A5361AB45BD62322F5C190D221D029A9911E6
+CB28A6A66D1DCC3AA4902FE4099990B7C75466FEC4315BBDB175E188A2AA5E03
 ```
 
-Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash [`version.json`](version.json) dosyasında da yayınlanır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/cb28a6a66d1dcc3aa4902fe4099990b7c75466fec4315bbdb175e188a2aa5e03) üzerinde de kontrol edebilirsiniz. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+
+## Proje hakkında
+
+ZeroTick tek bir geliştirici tarafından, yapay zeka araçlarının (Claude ve diğer modeller) yardımıyla geliştirildi. İçindeki ayarlar geliştiricinin kendi kullandığı, araştırdığı, güvenliğini denetlediği ve test ettiği ayarlardır, her biri araç ipucuyla listelenir ve kendiniz değerlendirebilirsiniz. Geri alma sisteminin amacı da bu: hiçbir ayarı körü körüne kabul etmek zorunda kalmamalısınız.
 
 ## Destek ve geri bildirim
 
@@ -92,9 +106,11 @@ Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Gü
 - **E-posta:** support@zerotick.app
 - **Değişiklik geçmişi:** [CHANGELOG.md](CHANGELOG.md)
 
+Lisans anahtarınızı lütfen herkese açık yerlerde paylaşmayın.
+
 ## Üçüncü taraf bileşenler
 
-ZeroTick, FPS ölçümü için Intel imzalı açık kaynak [PresentMon](https://github.com/GameTechDev/PresentMon) ikilisini içerir.
+ZeroTick, FPS ölçümü için Intel imzalı açık kaynak [PresentMon](https://github.com/GameTechDev/PresentMon) 2.6.1 ikilisini (MIT lisansı) içerir. Bildirimler [zerotick.app](https://zerotick.app/third-party-notices.txt) adresinde.
 
 ## Lisans
 
