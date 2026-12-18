@@ -8,7 +8,7 @@
 Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici ve Smart Game Mode. Yapılan her değişiklik önce yedeklenir ve geri alınabilir.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.0.9-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.1.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -86,13 +86,13 @@ Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTic
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.0.9** (Build 7.0.9.0, 4,40 MB):
+Sürüm **7.1.0** (Build 7.1.0.0, 4,45 MB):
 
 ```
-CB28A6A66D1DCC3AA4902FE4099990B7C75466FEC4315BBDB175E188A2AA5E03
+7FB26AB2968AFD0B1EBE0CD803560FE7199D54036E89A6F9FBD94A4F26C86930
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/cb28a6a66d1dcc3aa4902fe4099990b7c75466fec4315bbdb175e188a2aa5e03) üzerinde de kontrol edebilirsiniz. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/7fb26ab2968afd0b1ebe0cd803560fe7199d54036e89a6f9fbd94a4f26c86930) üzerinde de kontrol edebilirsiniz. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Proje hakkında
 
