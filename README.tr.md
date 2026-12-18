@@ -50,7 +50,7 @@
 |---|---|
 | **Hybrid Core** | Dengeli ve temkinli set. Sanallaştırmayı (WSL2, Docker) açık tutar ve anti-cheat'i gözetir. |
 | **Custom Matrix** | Her ayarı kendiniz seçersiniz, her kalemin araç ipucu vardır. |
-| **Extreme** | Tüm FPS ve Kernel seti (MPO hariç), 0,50 ms timer ve ağ ayarları. VBS / HVCI ve hypervisor katmanını kapatır, bu yüzden geri alana kadar WSL2 ve Docker çalışmaz. |
+| **Extreme** | MPO düzeltmesi, MSI modu ve doğrusal fare dışında tüm FPS ve Kernel ayarları (donanıma duyarlı olanlar bilgisayarınıza göre seçilir); 0,50 ms timer ve ağ ayarları dahil. VBS / HVCI ve hypervisor katmanını kapatır, bu yüzden geri alana kadar WSL2 ve Docker çalışmaz. |
 
 ### Ücretsiz önizleme ve lisans
 

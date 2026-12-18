@@ -20,7 +20,10 @@ All notable changes to the public releases of ZeroTick Optimizer. The installer 
 - ZeroMem counters (total freed, purge count) are now shared between the main window and the tray service, so the numbers stay consistent across sessions.
 
 ## 7.0.5 (2026-12-16)
-- Mode cards rebalanced and reordered: Hybrid Core, Custom Matrix, Extreme. Extreme now covers the full FPS & Kernel set (without MPO), and Hybrid is the conservative default.
+- Mode cards rebalanced and reordered: Hybrid Core, Custom Matrix, Extreme. Extreme now covers the FPS & Kernel set except the MPO fix, MSI mode and linear mouse, and Hybrid is the conservative default.
+
+## 7.0.4 (2026-12-16)
+- Version bump alongside website updates. No functional changes in the app.
 
 ## 7.0.3 (2026-12-16)
 - Fixes from a full code audit.

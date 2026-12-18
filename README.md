@@ -50,7 +50,7 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 |---|---|
 | **Hybrid Core** | A balanced, conservative set. Keeps virtualization (WSL2, Docker) active and stays anti-cheat aware. |
 | **Custom Matrix** | You pick every setting yourself, with a tooltip on each item. |
-| **Extreme** | The full FPS & Kernel set (without MPO), the 0.50 ms timer and network tuning. It turns VBS / HVCI and the hypervisor layer off, so WSL2 and Docker will not run until you roll it back. |
+| **Extreme** | Every FPS & Kernel setting except the MPO fix, MSI mode and linear mouse (hardware-sensitive ones follow your PC), including the 0.50 ms timer and network tuning. It turns VBS / HVCI and the hypervisor layer off, so WSL2 and Docker will not run until you roll it back. |
 
 ### Free preview and license
 
