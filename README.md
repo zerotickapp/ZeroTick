@@ -8,7 +8,7 @@
 Kernel and scheduler tuning, a 0.50 ms timer, GPU tweaks, the ZeroMem standby-RAM cleaner and Smart Game Mode. Every change is backed up first and can be undone.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Version](https://img.shields.io/badge/version-7.1.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.3.1-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -86,13 +86,13 @@ Compare the SHA-256 of the file you downloaded with the value below.
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Release **7.1.0** (Build 7.1.0.0, 4.45 MB):
+Release **7.3.1** (Build 7.3.1.0, 4.65 MB):
 
 ```
-7FB26AB2968AFD0B1EBE0CD803560FE7199D54036E89A6F9FBD94A4F26C86930
+FA4B4401321F4FA6EF37148169BCB8804CE32C0532169497FF1178A28D262D85
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/7fb26ab2968afd0b1ebe0cd803560fe7199d54036e89a6f9fbd94a4f26c86930). If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/fa4b4401321f4fa6ef37148169bcb8804ce32c0532169497ff1178a28d262d85). If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## About the project
 

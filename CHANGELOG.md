@@ -2,6 +2,28 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.3.1 (2026-12-20)
+- OneDrive removal now verifies the official Microsoft signature and folder safety before running.
+- Safe Mode recovery restores Windows services through the service manager so Windows Search and other services start cleanly.
+- Drift checks now cover all five telemetry tasks, dynamic Razer services, and mouse and visual settings.
+- Long gaming sessions clear closed background processes from EcoQoS and avoid repeating Standby memory purges when Alt-Tabbing between two monitored games.
+- File Lock Unlocker clearly explains when a OneDrive or linked folder is skipped for safety, the UWP picker resizes cleanly on shorter windows, Guard Mode notifications follow your tray balloon preference, and online license checks use server time to protect against clock mismatches.
+
+## 7.3.0 (2026-12-20)
+- Keyboard profile selection: press Tab to move between profiles and Enter or Space to select one.
+- Smoother color gradients shared across Simple and Advanced views, with long hardware names wrapping onto a second line.
+- Simple view shows system check results separately from the selected package setting count, and the dashboard displays current free/standby memory separately from total memory cleared by ZeroMem.
+
+## 7.2.0 (2026-12-19)
+- Guard Mode: checks every 20 minutes (never during a game) for settings reverted by Windows Update or another app, reapplies them in the background, and notifies via the tray (settings requiring confirmation like VBS/Hypervisor are notified instead of changed automatically).
+- Every (?) tooltip now starts with the plain-language FPS impact before technical details across all four languages.
+- Simple view never touches battery, thermal or sleep settings on laptops, and laptop detection also recognizes gaming laptops reporting a desktop chassis.
+- Before/After card only records a new reading after a real change, and the app shares the animated emerald theme with zerotick.app.
+
+## 7.1.1 (2026-12-19)
+- Safer restore: damaged backup records can no longer be interpreted as deletions, the last good backup copy is kept after recovery, and a setting counts as restored only when both registry type and value match.
+- GameBench preserves history when the primary results file is missing and releases the in-game hotkey properly if startup fails.
+
 ## 7.1.0 (2026-12-19)
 - New Simple view for people new to PC tuning: a health score, two packages (Balanced and Maximum), one "Speed up my PC" button, an automatic game boost switch and one-click maintenance on a single screen. New installs open in it; existing users keep the Advanced view, and the full interface is one click away.
 - Balanced keeps the Windows power plan so the PC stays cool and quiet when idle. Maximum also turns on the Ultimate Performance plan and disables core parking on processors that benefit from it. Hovering a package lists every setting it changes.
