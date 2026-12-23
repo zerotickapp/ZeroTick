@@ -4,18 +4,18 @@
 
 # ZeroTick Optimizer
 
-**Windows 10 / 11 için güvenli, tamamen geri alınabilir oyun ve düşük gecikme optimizasyon aracı.**
-Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici ve Smart Game Mode. Yapılan her değişiklik önce yedeklenir ve geri alınabilir.
+**Windows 10 / 11 için ölçen, yedekleyen ve geri alabilen oyun ve düşük gecikme optimizasyon aracı.**
+Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici, Smart Game Mode ve Koruma Modu. Ayarların orijinal değerleri önce kaydedilir, tek tıkla geri dönebilirsiniz.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.3.1-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.3.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
 
 [**İndir**](https://zerotick.app) · [Özellikler](#özellikler) · [Ekran görüntüleri](#ekran-görüntüleri) · [İndirmeyi doğrula](#indirmeyi-doğrula) · [SSS](docs/FAQ.tr.md) · [Değişiklikler](CHANGELOG.md) · [English](README.md)
 
-<img src="docs/screenshots/tr/01_dashboard.png" alt="ZeroTick Optimizer ana panel" width="860">
+<img src="docs/screenshots/tr/01_dashboard.jpg" alt="ZeroTick Optimizer ana panel" width="860">
 
 </div>
 
@@ -25,23 +25,25 @@
 
 Çoğu "optimizer" onlarca ayarı değiştirir ve ne olduğunu bilmeden bırakır. ZeroTick bunun tersi bir fikirle yapıldı:
 
-- **Uygulanmadan önce her değişikliği görürsünüz.** 79 ayarın her birinin araç ipucu, neye dokunduğunu söyler. Uygula'ya basmadan hiçbir şey değişmez.
-- **Her zaman geri dönebilirsiniz.** Orijinal değerler önce kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur.
+- **Uygulanmadan önce her değişikliği görürsünüz.** 79 ayarın her birinin araç ipucu, neye dokunduğunu söyler. Siz uygulamadan hiçbir şey değişmez.
+- **Geri dönebilirsiniz.** Bir ayar yazılmadan önce orijinal değeri kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur. Geri alınamayan birkaç işlem [SSS'de listelenir](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim).
 - **Sisteminize saygı duyar.** Profiller donanımınızı dikkate alır, varsayılanlar anti-cheat'i gözetir ve Hybrid profil WSL2 ile Docker'ın çalışmasını korur.
 
 ## Özellikler
 
 | | |
 |---|---|
+| **Basit görünüm** | Yeni kurulumlar tek ekranla açılır: sağlık puanı, iki paket (Dengeli ve Maksimum), otomatik oyun hızlandırma ve tek tıkla bakım. Tam arayüz bir tık ötede, Gelişmiş görünümde. |
 | **Atomic Rollback** | Kayıt defteri, servis, zamanlanmış görev, güç planı, ağ/DNS ve BCDEdit değişiklikleri kaydedilir ve doğrulanmış yedeklerden geri yüklenir. `ZeroTick_Recovery.bat` Güvenli Mod'dan da çalışır. |
 | **79 incelenebilir ayar** | 29 FPS ve Kernel, 43 Gizlilik ve Debloat, 7 GPU ve Ekran ayarı. Üç mod altında toplanır: `Hybrid Core`, `Custom Matrix` ve `Extreme`. |
 | **ZeroMem** | Standby listesini yalnızca standby belleği yüksek ve boş RAM düşükken temizler, çalışan oyunların çalışma kümelerine dokunmaz. Canlı 0,50 ms timer kilidi ve bellek geçmişi grafiği içerir. |
 | **Smart Game Mode** | Ön plan önceliği, anti-cheat'i gözeten işleyiş (Vanguard, EAC, FACEIT) ve arka plan uygulamaları için EcoQoS. Bilgisayarınızdaki yüklü oyunları algılar. |
-| **Oyun Benchmark** | Intel PresentMon ile (salt okunur ETW, oyuna enjeksiyon yok) ortalama FPS, %1 low ve kare sürelerini ölçer. Önce ve Sonra ölçümünü karşılaştırır, JSON veya PNG kart olarak dışa aktarır. |
-| **Araçlar ve Bakım** | Disk temizliği, başlangıç yöneticisi, DISM / SFC onarımı, seçmeli UWP kaldırma, File Lock Unlocker, Drift Check, özel DNS, disk ve pil sağlığı, 30 günlük kararlılık geçmişi ve sistem raporu. |
+| **Koruma Modu** | Windows'un ya da başka bir programın geri çevirdiği ayarları 20 dakikada bir (oyun sırasında asla) denetler ve yeniden uygular. VBS ve hypervisor için yalnızca bildirim gösterir. |
+| **Oyun Benchmark** | Intel PresentMon ile (salt okunur ETW, oyuna enjeksiyon yok) ortalama FPS, %1 ve %0,1 low FPS ile kare sürelerini ölçer. Önce ve Sonra ölçümünü karşılaştırır, JSON veya PNG kart olarak dışa aktarır. |
+| **Araçlar ve Bakım** | Disk temizliği, başlangıç yöneticisi, DISM / SFC onarımı, seçmeli UWP kaldırma, dosya kilidi çözücü, ayar sapması kontrolü, özel DNS, disk ve pil sağlığı, 30 günlük kararlılık geçmişi ve sistem raporu. |
 | **Teşhis araçları** | PCIe / WDDM / VRR durumu, 8000 Hz RawInput fare testi, canlı ping, Sleep(1) timer jitter, bozuk tweak tarayıcı, hayalet PnP taraması, USB XHCI topolojisi ve WHQL sürücü taraması. |
 | **Donanıma duyarlı** | Intel hibrit (P/E çekirdek), AMD X3D, dizüstü tespiti, NVIDIA / AMD / Intel GPU filtreleme. |
-| **İmzalı güncelleme** | Otomatik güncelleyici, bir şey kurmadan önce RSA-2048 imzasını ve kurulum dosyasının SHA-256 değerini doğrular. |
+| **İmzalı güncelleme** | Uygulama yeni sürümü arka planda denetler ve bir bant gösterir. Güncellemeyi siz başlattığınızda, kurmadan önce RSA-2048 imzasını ve kurulum dosyasının SHA-256 değerini doğrular. |
 | **Dört dil** | Türkçe, İngilizce, Rusça ve Çince. |
 
 ### Modlar
@@ -54,21 +56,23 @@
 
 ### Ücretsiz önizleme ve lisans
 
-Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, ZeroMem'i ve oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Tek seferlik ömür boyu lisans (1 PC), tüm optimizasyonları uygulama yeteneğini ve otomasyon özelliklerini açar. Güncel fiyat ve iade koşulları [zerotick.app](https://zerotick.app) adresinde.
+Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, standby belleği elle temizleyebilir, oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Tek seferlik ömür boyu lisans (₺199,99, 1 PC) ayarları uygulamayı ve otomasyon özelliklerini açar: Smart Game Mode, Koruma Modu, timer kilidi ve otomatik standby izleyicisi. [Fiyatlandırma](https://zerotick.app/tr/pricing) ve [iade koşulları](https://zerotick.app/tr/refunds) sayfalarına bakın.
 
 ## Ekran görüntüleri
 
 | FPS ve Kernel | Gizlilik ve Debloat | GPU ve Ekran |
 |---|---|---|
-| ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.png) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.png) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.png) |
+| ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.jpg) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.jpg) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.jpg) |
 
-| Sürücüler | Oyun | Oyun Benchmark |
+| Sürücüler | Oyun | ZeroMem |
 |---|---|---|
-| ![Sürücüler](docs/screenshots/tr/05_drivers.png) | ![Oyun](docs/screenshots/tr/06_gaming.png) | ![Oyun Benchmark](docs/screenshots/tr/07_game_benchmark.png) |
+| ![Sürücüler](docs/screenshots/tr/05_drivers.jpg) | ![Oyun](docs/screenshots/tr/06_gaming.jpg) | ![ZeroMem](docs/screenshots/tr/08_zeromem.jpg) |
 
-| ZeroMem | Araçlar ve Bakım |
-|---|---|
-| ![ZeroMem](docs/screenshots/tr/08_zeromem.png) | ![Araçlar ve Bakım](docs/screenshots/tr/09_tools.png) |
+| Araçlar ve Bakım | Basit görünüm * | Oyun Benchmark * |
+|---|---|---|
+| ![Araçlar ve Bakım](docs/screenshots/tr/09_tools.jpg) | ![Basit görünüm](docs/screenshots/tr/00_simple_view.webp) | ![Oyun Benchmark](docs/screenshots/tr/07_game_benchmark.webp) |
+
+\* Sitedeki etkileşimli önizlemeden alındı, örnek veri gösterir.
 
 ## ZeroTick'i edinin
 
@@ -86,13 +90,21 @@ Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTic
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.3.1** (Build 7.3.1.0, 4,65 MB):
+Sürüm **7.3.2** (Build 7.3.2.0, 4,66 MB):
 
 ```
-FA4B4401321F4FA6EF37148169BCB8804CE32C0532169497FF1178A28D262D85
+6B875D0E563AB11E3BA4F463A7A301C8E1CB00482BC6B0661EA281503EB3F33D
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/fa4b4401321f4fa6ef37148169bcb8804ce32c0532169497ff1178a28d262d85) üzerinde de kontrol edebilirsiniz. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/6b875d0e563ab11e3ba4f463a7a301c8e1cb00482bc6b0661ea281503eb3f33d) üzerinde de kontrol edebilirsiniz. Kurulum dosyası henüz kod imzalı değildir, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+
+## Rehberler
+
+- [FPS ve %1 low ölçümü](https://zerotick.app/tr/ozellikler/fps-benchmark)
+- [Standby RAM: temizlik ne zaman işe yarar](https://zerotick.app/tr/ozellikler/standby-ram-temizleyici)
+- [Windows 11 gizlilik ve arka plan ayarları](https://zerotick.app/tr/ozellikler/windows-11-debloat)
+- [WHQL sürücü güncellemeleri](https://zerotick.app/tr/ozellikler/whql-surucu-guncelleme)
+- [Güvenlik, geri alma ve anti-cheat](https://zerotick.app/tr/guvenlik)
 
 ## Proje hakkında
 

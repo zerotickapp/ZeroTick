@@ -2,6 +2,13 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.3.2 (2026-12-23)
+- Power settings applied while a game is running now go to your own power plan. If Smart Game Mode has temporarily raised the plan, ZeroTick returns to yours first, compares the settings again and applies only what is missing, so the change stays after you close the game. If your plan cannot be restored, power settings are skipped and you are told why.
+- An instant switch that could not be applied turns back off and shows the reason.
+- The Simple view counts only the settings it actually applied.
+- Several Chinese messages that were cut short now appear in full.
+- The interactive preview on zerotick.app includes the Simple view, and its settings and hints match the desktop app.
+
 ## 7.3.1 (2026-12-20)
 - OneDrive removal now verifies the official Microsoft signature and folder safety before running.
 - Safe Mode recovery restores Windows services through the service manager so Windows Search and other services start cleanly.

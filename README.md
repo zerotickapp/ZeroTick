@@ -4,18 +4,18 @@
 
 # ZeroTick Optimizer
 
-**Safe, fully reversible Windows 10 / 11 gaming and low-latency optimizer.**
-Kernel and scheduler tuning, a 0.50 ms timer, GPU tweaks, the ZeroMem standby-RAM cleaner and Smart Game Mode. Every change is backed up first and can be undone.
+**Windows 10 / 11 gaming and low-latency optimizer that measures, backs up and rolls back.**
+Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-RAM cleaner, Smart Game Mode and Guard Mode. Original setting values are saved first, so you can go back in one click.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Version](https://img.shields.io/badge/version-7.3.1-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.3.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
 
 [**Download**](https://zerotick.app) · [Features](#features) · [Screenshots](#screenshots) · [Verify your download](#verify-your-download) · [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md) · [Türkçe](README.tr.md)
 
-<img src="docs/screenshots/tr/01_dashboard.png" alt="ZeroTick Optimizer dashboard" width="860">
+<img src="docs/screenshots/en/00_simple_view.webp" alt="ZeroTick Optimizer Simple view with Balanced and Maximum packages" width="860">
 
 </div>
 
@@ -25,23 +25,25 @@ Kernel and scheduler tuning, a 0.50 ms timer, GPU tweaks, the ZeroMem standby-RA
 
 Most "optimizer" tools change dozens of settings and leave you guessing what happened. ZeroTick is built around the opposite idea:
 
-- **You see every change before it is applied.** Each of the 79 settings has a tooltip that says exactly what it touches, and nothing changes until you press apply.
-- **You can always go back.** Original values are saved first, and the rollback tools stay free in every mode. A Safe Mode compatible recovery script is created too.
+- **You see every change before it is applied.** Each of the 79 settings has a tooltip that says exactly what it touches, and nothing changes until you apply it.
+- **You can go back.** Original values are saved before a setting is written, and the rollback tools stay free in every mode. A Safe Mode compatible recovery script is created too. The few actions that cannot be undone are [listed in the FAQ](docs/FAQ.md#can-i-undo-everything).
 - **It respects your setup.** Profiles take your hardware into account, defaults are anti-cheat aware, and the Hybrid profile keeps WSL2 and Docker working.
 
 ## Features
 
 | | |
 |---|---|
+| **Simple view** | New installs open on one screen: a health score, two packages (Balanced and Maximum), automatic game boost and one-click maintenance. The full interface is one click away as the Advanced view. |
 | **Atomic Rollback** | Registry, service, scheduled-task, power-plan, network/DNS and BCDEdit changes are recorded and restored from verified backups. `ZeroTick_Recovery.bat` works from Safe Mode. |
 | **79 reviewable settings** | 29 FPS & Kernel, 43 Privacy & Debloat and 7 GPU & Display settings, grouped into three modes: `Hybrid Core`, `Custom Matrix` and `Extreme`. |
 | **ZeroMem** | Purges the standby list only when standby memory is high and free RAM is low, and leaves the working sets of running games alone. Includes a live 0.50 ms timer lock and a memory history chart. |
 | **Smart Game Mode** | Foreground priority, anti-cheat aware handling (Vanguard, EAC, FACEIT) and EcoQoS for background apps. Detects the games installed on your PC. |
-| **Game Benchmark** | Measures average FPS, 1% low and frame times with Intel PresentMon (read-only ETW, no injection into the game). Compare a Before and an After run, export JSON or a PNG card. |
+| **Guard Mode** | Checks every 20 minutes, never during a game, for settings that Windows or another program reverted and applies them again. For VBS and the hypervisor it only notifies you. |
+| **Game Benchmark** | Measures average FPS, 1% and 0.1% low FPS and frame times with Intel PresentMon (read-only ETW, no injection into the game). Compare a Before and an After run, export JSON or a PNG card. |
 | **Tools & Maintenance** | Disk cleanup, startup manager, DISM / SFC repair, selective UWP app removal, File Lock Unlocker, Drift Check, custom DNS, disk and battery health, 30-day stability history and a system report. |
 | **Diagnostics** | PCIe / WDDM / VRR state, 8000 Hz RawInput mouse test, live ping, Sleep(1) timer jitter, broken-tweak scanner, ghost PnP scan, USB XHCI topology and a WHQL driver scan. |
 | **Hardware aware** | Intel hybrid (P/E cores), AMD X3D, laptop detection, and NVIDIA, AMD and Intel GPU filtering. |
-| **Signed updates** | The auto-updater checks an RSA-2048 signature and the SHA-256 of the installer before it installs anything. |
+| **Signed updates** | The app looks for a new build in the background and shows a banner. When you start the update, it checks the RSA-2048 signature and the SHA-256 of the installer before installing. |
 | **Four languages** | Turkish, English, Russian and Chinese. |
 
 ### Modes
@@ -54,21 +56,21 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 
 ### Free preview and license
 
-One installer covers everything. The free preview lets you review all 79 settings, run the 29 diagnostic, measurement and maintenance tools, use ZeroMem and the game benchmark, and use every rollback tool. A one-time lifetime license (1 PC) unlocks applying the full set of optimizations and the automation features. Current price and refund terms are on [zerotick.app](https://zerotick.app).
+One installer covers everything. The free preview lets you review all 79 settings, run the 29 diagnostic, measurement and maintenance tools, clean standby memory by hand, run the game benchmark and use every rollback tool. A one-time lifetime license (US$6.99, 1 PC, taxes may apply) unlocks applying the settings and the automation features: Smart Game Mode, Guard Mode, the timer lock and the automatic standby watcher. See [pricing](https://zerotick.app/pricing) and [refund terms](https://zerotick.app/refunds).
 
 ## Screenshots
 
-| FPS & Kernel | Privacy & Debloat | GPU & Display |
-|---|---|---|
-| ![FPS & Kernel](docs/screenshots/tr/02_fps_kernel.png) | ![Privacy & Debloat](docs/screenshots/tr/03_privacy_debloat.png) | ![GPU & Display](docs/screenshots/tr/04_gpu_display.png) |
+These come from the interactive preview on [zerotick.app](https://zerotick.app/en/) and show sample data. You can click through every tab there without installing anything.
 
-| Drivers | Gaming | Game Benchmark |
-|---|---|---|
-| ![Drivers](docs/screenshots/tr/05_drivers.png) | ![Gaming](docs/screenshots/tr/06_gaming.png) | ![Game Benchmark](docs/screenshots/tr/07_game_benchmark.png) |
-
-| ZeroMem | Tools & Maintenance |
+| Privacy & Debloat | Drivers |
 |---|---|
-| ![ZeroMem](docs/screenshots/tr/08_zeromem.png) | ![Tools & Maintenance](docs/screenshots/tr/09_tools.png) |
+| ![Privacy & Debloat](docs/screenshots/en/03_privacy_debloat.webp) | ![Drivers](docs/screenshots/en/05_drivers.webp) |
+
+| Game Benchmark | ZeroMem |
+|---|---|
+| ![Game Benchmark](docs/screenshots/en/07_game_benchmark.webp) | ![ZeroMem](docs/screenshots/en/08_zeromem.webp) |
+
+Screenshots of the installed app (Turkish) are in the [Turkish README](README.tr.md#ekran-görüntüleri).
 
 ## Get ZeroTick
 
@@ -86,13 +88,21 @@ Compare the SHA-256 of the file you downloaded with the value below.
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Release **7.3.1** (Build 7.3.1.0, 4.65 MB):
+Release **7.3.2** (Build 7.3.2.0, 4.66 MB):
 
 ```
-FA4B4401321F4FA6EF37148169BCB8804CE32C0532169497FF1178A28D262D85
+6B875D0E563AB11E3BA4F463A7A301C8E1CB00482BC6B0661EA281503EB3F33D
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/fa4b4401321f4fa6ef37148169bcb8804ce32c0532169497ff1178a28d262d85). If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/6b875d0e563ab11e3ba4f463a7a301c8e1cb00482bc6b0661ea281503eb3f33d). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+
+## Guides
+
+- [Measure FPS and 1% lows](https://zerotick.app/features/fps-benchmark)
+- [Standby RAM: when cleaning helps](https://zerotick.app/features/standby-ram-cleaner)
+- [Windows 11 privacy and background settings](https://zerotick.app/features/windows-11-debloat)
+- [WHQL driver updates](https://zerotick.app/features/whql-driver-updater)
+- [Security, rollback and anti-cheat](https://zerotick.app/security)
 
 ## About the project
 

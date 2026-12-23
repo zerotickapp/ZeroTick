@@ -1,10 +1,12 @@
 # Sık Sorulan Sorular
 
 ## ZeroTick güvenli mi?
-Her değişiklik uygulanmadan önce kaydedilir ve uygula düğmesine basmadan hiçbir şey değişmez. Her ayarın ne yaptığını araç ipucundan görebilirsiniz. Hybrid Core modu, sanallaştırmanın (WSL2, Docker) çalışmaya devam etmesi için tasarlanmıştır.
+Bir ayar değişmeden önce orijinal değeri kaydedilir ve siz uygulamadan hiçbir ayar değişmez. Her ayarın ne yaptığını araç ipucundan görebilirsiniz. Hybrid Core modu, sanallaştırmanın (WSL2, Docker) çalışmaya devam etmesi için tasarlanmıştır.
 
 ## Her şeyi geri alabilir miyim?
-Evet. Orijinal Windows değerleri ilk kullanımda kaydedilir ve **Atomic Rollback** bunları geri yükler. Geri alma ve IFEO / QoS kaldırma araçları her modda ücretsizdir. Windows normal açılmasa bile ayarları geri yükleyebilmeniz için Güvenli Mod ile uyumlu bir kurtarma betiği (`ZeroTick_Recovery.bat`) de oluşturulur.
+Ayarlar için evet. Orijinal Windows değerleri ilk değişiklikten önce kaydedilir ve **Atomic Rollback** bunları geri yükler. Geri alma ve IFEO / QoS kaldırma araçları her modda ücretsizdir. Windows normal açılmasa bile ayarları geri yükleyebilmeniz için Güvenli Mod ile uyumlu bir kurtarma betiği (`ZeroTick_Recovery.bat`) de oluşturulur.
+
+Ayar olmayan bazı işlemler geri alınamaz: kaldırılan uygulamalar (Microsoft Store'dan yeniden kurabilirsiniz), silinen geçici dosyalar, Winsock sıfırlama, DISM / SFC onarımı ve kaldırılan hayalet aygıtlar. Sürücü kurulumundan önce ZeroTick bir Sistem Geri Yükleme Noktası oluşturmayı dener.
 
 ## Anti-cheat (Vanguard, EAC, FACEIT) ile çalışır mı?
 Profiller anti-cheat'i gözeten şekilde, bu sistemlerin sık işaretlediği ayarlardan kaçınacak biçimde hazırlanmıştır. Hiçbir optimizer, üçüncü taraf bir anti-cheat'in sistemi gelecekte nasıl değerlendireceğini garanti edemez. Emin değilseniz oyunun kendi yönergelerine bakın ve en temkinli set için Hybrid Core modunu kullanın.
@@ -16,16 +18,22 @@ Extreme, VBS / HVCI ve hypervisor katmanını kapatır. Bu yüzden değişikliğ
 Windows 10 ve Windows 11 (64 bit). Arayüz Türkçe, İngilizce, Rusça ve Çince olarak kullanılabilir.
 
 ## ZeroMem nedir?
-Standby belleği yüksek ve boş RAM düşükken Windows standby listesini temizleyen arka plan servisidir. Çalışan oyunların çalışma kümelerine dokunmaz. Servis çalışırken 0,50 ms timer çözünürlüğünü de aktif tutar ve çok düşük bellek kullanımıyla sistem tepsisinden çalışmaya devam edebilir.
+Bellek sekmesidir. Boş, standby ve kullanımdaki belleği zaman içinde gösterir ve Windows standby listesini elle temizlemenizi sağlar; bu kısım ücretsizdir. Lisansla birlikte otomatik izleyici, listeyi yalnızca standby belleği yüksek ve boş RAM düşükken temizler, timer kilidi de 0,50 ms çözünürlüğü aktif tutar. Çalışan oyunların çalışma kümelerine dokunmaz ve sistem tepsisinden (yaklaşık 10 MB) çalışmaya devam edebilir.
+
+## Koruma Modu nedir?
+Windows güncellemeleri ve başka programlar bazen ayarları geri çevirir. Koruma Modu 20 dakikada bir (oyun sırasında asla) denetler ve geri dönen ayarları yeniden uygular. VBS ve hypervisor için yalnızca bildirim gösterir. Lisans gerektirir ve istediğiniz zaman kapatılabilir. Açıkken uygulama yaklaşık 10 MB'lık hafif tepsiye geçmez, tam olarak tepside kalır.
+
+## Basit ve Gelişmiş görünüm arasındaki fark nedir?
+Basit görünüm, Dengeli ve Maksimum paketleri olan tek ekrandır. Güvenlik korumalarını değiştirmez, uygulama kaldırmaz ve ekran yenileme hızına dokunmaz. Gelişmiş görünüm 79 ayarın tamamını ve bütün araçları gösterir. İstediğiniz zaman geçiş yapabilirsiniz.
 
 ## Oyun benchmark'ı neyi ölçer?
-Intel PresentMon ile ortalama FPS, %1 low FPS ve kare sürelerini ölçer. Windows olay izlerini okur, oyuna hiçbir şey enjekte etmez. Önce ölçümünü alın, değişiklikleri uygulayın, Sonra ölçümünü alıp karşılaştırın. Sonuçlar JSON veya PNG kart olarak dışa aktarılabilir.
+Intel PresentMon ile ortalama FPS, %1 ve %0,1 low FPS ile kare sürelerini ölçer. Windows olay izlerini okur, oyuna hiçbir şey enjekte etmez. Önce ölçümünü alın, değişiklikleri uygulayın, Sonra ölçümünü alıp karşılaştırın. Sonuçlar JSON veya PNG kart olarak dışa aktarılabilir.
 
 ## Neler ücretsiz, neler lisans gerektirir?
-Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, oyun benchmark'ı, ZeroMem, temel bakım (DNS, geçici dosyalar, shader cache) ve tüm geri alma araçları dahil 29 teşhis, ölçüm ve bakım aracını kullanabilirsiniz. Bir PC için tek seferlik ömür boyu lisans, tüm optimizasyonları uygulamayı ve Smart Game Mode ile otomatik standby izleyicisi gibi otomasyon özelliklerini açar. Güncel fiyat ve iade koşulları için [zerotick.app](https://zerotick.app) adresine bakın.
+Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, oyun benchmark'ı, ZeroMem, temel bakım (DNS, geçici dosyalar, shader cache) ve tüm geri alma araçları dahil 29 teşhis, ölçüm ve bakım aracını kullanabilirsiniz. Bir PC için tek seferlik ömür boyu lisans, tüm optimizasyonları uygulamayı ve Smart Game Mode, Koruma Modu, otomatik standby izleyicisi gibi otomasyon özelliklerini açar. Lisans ₺199,99'dur ve bir kodla etkinleştirilir. Aynı bilgisayara yeniden Windows kurarsanız aynı kodla tekrar etkinleştirirsiniz. [Fiyatlandırma](https://zerotick.app/tr/pricing) ve [iade koşulları](https://zerotick.app/tr/refunds) sayfalarına bakın.
 
 ## Güncellemeler nasıl çalışır?
-Uygulama yeni sürümleri kontrol eder ve bir şey kurmadan önce kurulum dosyasının RSA-2048 imzasını ve SHA-256 değerini doğrular. Güncellemeler ücretsizdir.
+Uygulama açıldıktan iki dakika sonra ve ardından altı saatte bir yeni sürüm denetler, varsa bir bant gösterir. Güncellemeyi siz başlatmadan hiçbir şey kurulmaz. Kurmadan önce RSA-2048 imzası ve kurulum dosyasının SHA-256 değeri doğrulanır. Güncellemeler ücretsizdir.
 
 ## Nasıl kaldırırım?
 Windows'ta *Uygulamalar ve özellikler* bölümünü açın, **ZeroTick Optimizer**'ı seçip kaldırın. Orijinal ayarlarınızın geri yüklenmesini istiyorsanız önce Atomic Rollback'i kullanın.
