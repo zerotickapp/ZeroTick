@@ -8,7 +8,7 @@
 Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-RAM cleaner, Smart Game Mode and Guard Mode. Original setting values are saved first, so you can go back in one click.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Version](https://img.shields.io/badge/version-7.3.4-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.3.5-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -56,7 +56,7 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 
 ### Free preview and license
 
-One installer covers everything. The free preview lets you review all 79 settings, run the 29 diagnostic, measurement and maintenance tools, clean standby memory by hand, run the game benchmark and use every rollback tool. A one-time lifetime license (US$6.99, 1 PC, taxes may apply) unlocks applying the settings and the automation features: Smart Game Mode, Guard Mode, the timer lock and the automatic standby watcher. See [pricing](https://zerotick.app/pricing) and [refund terms](https://zerotick.app/refunds).
+One installer covers everything. The free preview lets you review all 79 settings, run the 29 diagnostic, measurement and maintenance tools, clean standby memory by hand, run the game benchmark and use every rollback tool. A one-time lifetime license (US$4.99, 1 PC, taxes may apply) unlocks applying the settings and the automation features: Smart Game Mode, Guard Mode, the timer lock and the automatic standby watcher. See [pricing](https://zerotick.app/pricing) and [refund terms](https://zerotick.app/refunds).
 
 ## Screenshots
 
@@ -88,13 +88,13 @@ Compare the SHA-256 of the file you downloaded with the value below.
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Release **7.3.4** (Build 7.3.4.0, 4.68 MB):
+Release **7.3.5** (Build 7.3.5.0, 4.71 MB):
 
 ```
-5E1271FBFA732053AAE451198EE97898350E310E501F0DA6AA772AF65AF6DDCD
+7FF7A9764BEFA4A3384C97DB1EBDE04970202873368659187B9F78454375D5B8
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/5e1271fbfa732053aae451198ee97898350e310e501f0da6aa772af65af6ddcd). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97db1ebde04970202873368659187b9f78454375d5b8). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## Guides
 

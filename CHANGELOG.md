@@ -2,6 +2,14 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.3.5 (2026-12-25)
+- Setup runs only its own copy of the measurement tool, from a folder that only administrators can change. If some files cannot be deleted during uninstall, the uninstaller lists them.
+- Backups of per-user settings record the Windows account they belong to. Another account on the same PC no longer changes or restores those settings, and ZeroTick tells you which account to use. For backups from earlier builds, this starts after you revert them once.
+- If a Windows command takes too long, the backup is kept so you can still revert the setting. You are warned when the backup file cannot be read or saved.
+- A setting is left unchanged if its current value could not be restored later. A single setting can be reverted even if your original power plan has been deleted.
+- Guard Mode waits while a driver scan or installation is running.
+- If you disable the ZeroTick startup task in Task Scheduler, it stays disabled.
+
 ## 7.3.4 (2026-12-25)
 - The device ID used for licensing is calculated the same way on Turkish Windows as in every other language. Existing licenses keep working.
 - Smart Game Mode no longer treats the Rockstar and Riot clients as games, so the power plan is not kept raised while only a client is open.
