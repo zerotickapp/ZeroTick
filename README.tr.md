@@ -8,7 +8,7 @@
 Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici, Smart Game Mode ve Koruma Modu. Ayarların orijinal değerleri önce kaydedilir, tek tıkla geri dönebilirsiniz.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.3.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.3.4-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -90,13 +90,13 @@ Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTic
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.3.2** (Build 7.3.2.0, 4,66 MB):
+Sürüm **7.3.4** (Build 7.3.4.0, 4,68 MB):
 
 ```
-6B875D0E563AB11E3BA4F463A7A301C8E1CB00482BC6B0661EA281503EB3F33D
+5E1271FBFA732053AAE451198EE97898350E310E501F0DA6AA772AF65AF6DDCD
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/6b875d0e563ab11e3ba4f463a7a301c8e1cb00482bc6b0661ea281503eb3f33d) üzerinde de kontrol edebilirsiniz. Kurulum dosyası henüz kod imzalı değildir, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/5e1271fbfa732053aae451198ee97898350e310e501f0da6aa772af65af6ddcd) üzerinde de kontrol edebilirsiniz. Kurulum dosyası henüz kod imzalı değildir, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Rehberler
 

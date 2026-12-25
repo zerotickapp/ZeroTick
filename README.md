@@ -8,7 +8,7 @@
 Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-RAM cleaner, Smart Game Mode and Guard Mode. Original setting values are saved first, so you can go back in one click.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Version](https://img.shields.io/badge/version-7.3.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.3.4-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -88,13 +88,13 @@ Compare the SHA-256 of the file you downloaded with the value below.
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Release **7.3.2** (Build 7.3.2.0, 4.66 MB):
+Release **7.3.4** (Build 7.3.4.0, 4.68 MB):
 
 ```
-6B875D0E563AB11E3BA4F463A7A301C8E1CB00482BC6B0661EA281503EB3F33D
+5E1271FBFA732053AAE451198EE97898350E310E501F0DA6AA772AF65AF6DDCD
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/6b875d0e563ab11e3ba4f463a7a301c8e1cb00482bc6b0661ea281503eb3f33d). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/5e1271fbfa732053aae451198ee97898350e310e501f0da6aa772af65af6ddcd). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## Guides
 

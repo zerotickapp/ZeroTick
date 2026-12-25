@@ -2,6 +2,19 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.3.4 (2026-12-25)
+- The device ID used for licensing is calculated the same way on Turkish Windows as in every other language. Existing licenses keep working.
+- Smart Game Mode no longer treats the Rockstar and Riot clients as games, so the power plan is not kept raised while only a client is open.
+- Cancelling a Windows shutdown no longer closes ZeroTick in the tray, and if an update fails, the installed app opens again.
+- Settings you revert in the Rollback Center now switch off too, so the next apply does not write them back. With instant apply on, switching a setting off reverts it even without a license.
+- Guard Mode says when a setting could not be reapplied, and an unreadable backup file is reported as such instead of as nothing to revert.
+- The leftover device list opens correctly when it finds a single device.
+
+## 7.3.3 (2026-12-25)
+- The ZeroMem memory chart keeps the last 24 hours on your PC, so it is still there after you close and reopen ZeroTick. A 24-hour range joins the 2 to 30 minute views.
+- Cleaned, free and standby memory are shown in GB once they pass 1 GB.
+- The chart no longer disappears in a smaller window; the page scrolls instead.
+
 ## 7.3.2 (2026-12-23)
 - Power settings applied while a game is running now go to your own power plan. If Smart Game Mode has temporarily raised the plan, ZeroTick returns to yours first, compares the settings again and applies only what is missing, so the change stays after you close the game. If your plan cannot be restored, power settings are skipped and you are told why.
 - An instant switch that could not be applied turns back off and shows the reason.
