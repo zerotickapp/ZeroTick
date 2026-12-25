@@ -19,14 +19,14 @@
 
 </div>
 
-> Bu depo ZeroTick Optimizer'ın herkese açık ana sayfasıdır: belgeler, ekran görüntüleri, sürüm bilgileri ve destek. Uygulamanın kaynak kodu kapalıdır ve burada yayınlanmaz.
+> Bu depo ZeroTick Optimizer'ın herkese açık ana sayfasıdır: belgeler, ekran görüntüleri, sürüm bilgileri ve destek. ZeroTick tescilli bir yazılımdır ve yalnızca [zerotick.app](https://zerotick.app) üzerinden dağıtılır.
 
 ## Neden ZeroTick
 
-Çoğu "optimizer" onlarca ayarı değiştirir ve ne olduğunu bilmeden bırakır. ZeroTick bunun tersi bir fikirle yapıldı:
+ZeroTick, üç fikir üzerine kurulu bir Windows optimizasyon programıdır:
 
 - **Uygulanmadan önce her değişikliği görürsünüz.** 79 ayarın her birinin araç ipucu, neye dokunduğunu söyler. Siz uygulamadan hiçbir şey değişmez.
-- **Geri dönebilirsiniz.** Bir ayar yazılmadan önce orijinal değeri kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur. Geri alınamayan birkaç işlem [SSS'de listelenir](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim).
+- **Geri dönebilirsiniz.** Bir ayar yazılmadan önce orijinal değeri kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur. Geri almanın neleri kapsadığı [SSS'de açıklanır](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim).
 - **Sisteminize saygı duyar.** Profiller donanımınızı dikkate alır, varsayılanlar anti-cheat'i gözetir ve Hybrid profil WSL2 ile Docker'ın çalışmasını korur.
 
 ## Özellikler
@@ -52,7 +52,7 @@
 |---|---|
 | **Hybrid Core** | Dengeli ve temkinli set. Sanallaştırmayı (WSL2, Docker) açık tutar ve anti-cheat'i gözetir. |
 | **Custom Matrix** | Her ayarı kendiniz seçersiniz, her kalemin araç ipucu vardır. |
-| **Extreme** | MPO düzeltmesi, MSI modu ve doğrusal fare dışında tüm FPS ve Kernel ayarları (donanıma duyarlı olanlar bilgisayarınıza göre seçilir); 0,50 ms timer ve ağ ayarları dahil. VBS / HVCI ve hypervisor katmanını kapatır, bu yüzden geri alana kadar WSL2 ve Docker çalışmaz. |
+| **Extreme** | MPO düzeltmesi, MSI modu ve doğrusal fare dışında tüm FPS ve Kernel ayarları (donanıma duyarlı olanlar bilgisayarınıza göre seçilir); 0,50 ms timer ve ağ ayarları dahil. VBS / HVCI ve hypervisor katmanı kapalı çalışır; WSL2 veya Docker kullanıyorsanız Hybrid Core'u seçin. |
 
 ### Ücretsiz önizleme ve lisans
 
@@ -96,7 +96,7 @@ Sürüm **7.3.5** (Build 7.3.5.0, 4,71 MB):
 7FF7A9764BEFA4A3384C97DB1EBDE04970202873368659187B9F78454375D5B8
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97db1ebde04970202873368659187b9f78454375d5b8) üzerinde de kontrol edebilirsiniz. Kurulum dosyası henüz kod imzalı değildir, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" uyarısı gösterebilir. Hash farklıysa dosyayı çalıştırmayın ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97db1ebde04970202873368659187b9f78454375d5b8) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Rehberler
 
@@ -108,7 +108,7 @@ Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97
 
 ## Proje hakkında
 
-ZeroTick tek bir geliştirici tarafından, yapay zeka araçlarının (Claude ve diğer modeller) yardımıyla geliştirildi. İçindeki ayarlar geliştiricinin kendi kullandığı, araştırdığı, güvenliğini denetlediği ve test ettiği ayarlardır, her biri araç ipucuyla listelenir ve kendiniz değerlendirebilirsiniz. Geri alma sisteminin amacı da bu: hiçbir ayarı körü körüne kabul etmek zorunda kalmamalısınız.
+ZeroTick'i tek bir geliştirici yapıyor ve geliştirme sırasında yapay zeka araçlarından da yararlanıyor. İçindeki ayarlar geliştiricinin kendi kullandığı, araştırdığı, güvenliğini denetlediği ve test ettiği ayarlardır. Her birinin araç ipucu neyi değiştirdiğini söyler ve orijinal değeri kaydedildiği için geri dönebilirsiniz.
 
 ## Destek ve geri bildirim
 

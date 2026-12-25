@@ -19,14 +19,14 @@ Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-
 
 </div>
 
-> This repository is the public home of ZeroTick Optimizer: documentation, screenshots, release information and support. The application source code is closed and is not published here.
+> This repository is the public home of ZeroTick Optimizer: documentation, screenshots, release information and support. ZeroTick is proprietary software and is distributed only from [zerotick.app](https://zerotick.app).
 
 ## Why ZeroTick
 
-Most "optimizer" tools change dozens of settings and leave you guessing what happened. ZeroTick is built around the opposite idea:
+ZeroTick is a Windows optimizer built around three ideas:
 
 - **You see every change before it is applied.** Each of the 79 settings has a tooltip that says exactly what it touches, and nothing changes until you apply it.
-- **You can go back.** Original values are saved before a setting is written, and the rollback tools stay free in every mode. A Safe Mode compatible recovery script is created too. The few actions that cannot be undone are [listed in the FAQ](docs/FAQ.md#can-i-undo-everything).
+- **You can go back.** Original values are saved before a setting is written, and the rollback tools stay free in every mode. A Safe Mode compatible recovery script is created too. The FAQ explains [what rollback covers](docs/FAQ.md#can-i-undo-everything).
 - **It respects your setup.** Profiles take your hardware into account, defaults are anti-cheat aware, and the Hybrid profile keeps WSL2 and Docker working.
 
 ## Features
@@ -52,7 +52,7 @@ Most "optimizer" tools change dozens of settings and leave you guessing what hap
 |---|---|
 | **Hybrid Core** | A balanced, conservative set. Keeps virtualization (WSL2, Docker) active and stays anti-cheat aware. |
 | **Custom Matrix** | You pick every setting yourself, with a tooltip on each item. |
-| **Extreme** | Every FPS & Kernel setting except the MPO fix, MSI mode and linear mouse (hardware-sensitive ones follow your PC), including the 0.50 ms timer and network tuning. It turns VBS / HVCI and the hypervisor layer off, so WSL2 and Docker will not run until you roll it back. |
+| **Extreme** | Every FPS & Kernel setting except the MPO fix, MSI mode and linear mouse (hardware-sensitive ones follow your PC), including the 0.50 ms timer and network tuning. It runs with VBS / HVCI and the hypervisor layer off; choose Hybrid Core if you use WSL2 or Docker. |
 
 ### Free preview and license
 
@@ -94,7 +94,7 @@ Release **7.3.5** (Build 7.3.5.0, 4.71 MB):
 7FF7A9764BEFA4A3384C97DB1EBDE04970202873368659187B9F78454375D5B8
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97db1ebde04970202873368659187b9f78454375d5b8). The installer is not code-signed yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. If the hash differs, do not run the file and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/7ff7a9764befa4a3384c97db1ebde04970202873368659187b9f78454375d5b8). The installer does not carry a code-signing certificate yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. A matching hash confirms that you have the original file. If it differs, delete the file, download it again from zerotick.app and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## Guides
 
@@ -106,7 +106,7 @@ You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/
 
 ## About the project
 
-ZeroTick is made by one developer and was built with the help of AI tools (Claude and other models). The settings inside are ones the developer has used, researched, checked for safety and tested personally, and every one of them is listed with a tooltip so you can judge it yourself. That is also why rollback exists: you should never have to take a setting on faith.
+ZeroTick is made by one developer, who also uses AI tools in development. The developer has used, researched, checked for safety and personally tested the settings inside. Each one is listed with a tooltip that says what it changes, and its original value is saved so you can go back.
 
 ## Support & feedback
 

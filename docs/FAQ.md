@@ -4,15 +4,15 @@
 The original value of a setting is recorded before it is changed, and no setting changes until you apply it. You can review what each setting does through its tooltip. The Hybrid Core mode is designed to keep virtualization (WSL2, Docker) working.
 
 ## Can I undo everything?
-Settings, yes. Original Windows values are saved before the first change and **Atomic Rollback** restores them. Rollback and the IFEO / QoS removal tools are available in every mode, free of charge. A Safe Mode compatible recovery script (`ZeroTick_Recovery.bat`) is also created, so you can restore settings even if Windows does not start normally.
+You can undo every setting change. Original Windows values are saved before the first change and **Atomic Rollback** restores them. Rollback and the IFEO / QoS removal tools are available in every mode, free of charge. A Safe Mode compatible recovery script (`ZeroTick_Recovery.bat`) is also created, so you can restore settings even if Windows does not start normally.
 
-Some actions are not settings and cannot be rolled back: removed apps (reinstall them from the Microsoft Store), deleted temporary files, a Winsock reset, DISM / SFC repairs and removed ghost devices. Before a driver install, ZeroTick tries to create a System Restore Point.
+Rollback covers settings. Cleanup and repair actions are permanent: removed apps (you can reinstall them from the Microsoft Store), deleted temporary files, a Winsock reset, DISM / SFC repairs and removed ghost devices. Before a driver install, ZeroTick tries to create a System Restore Point.
 
 ## Does it work with anti-cheat (Vanguard, EAC, FACEIT)?
-Profiles are built to be anti-cheat aware and avoid settings that those systems commonly flag. No optimizer can promise how a third-party anti-cheat will treat a system in the future, so check the game's own guidance if you are unsure, and use the Hybrid Core mode if you want the most conservative set.
+Profiles are built to be anti-cheat aware and avoid settings that those systems commonly flag. Each anti-cheat sets its own rules and can change them, so follow the game's own guidance. Hybrid Core is the most conservative set.
 
-## Does Extreme mode break anything?
-Extreme turns VBS / HVCI and the hypervisor layer off, so WSL2, Docker and other virtualization features stop working until you roll the change back. If you need them, stay on Hybrid Core.
+## What does Extreme mode change?
+Extreme applies the widest ready-made set of FPS & Kernel settings and turns VBS / HVCI and the hypervisor layer off. WSL2, Docker and other virtualization features need that layer, so choose Hybrid Core if you use them. Rolling back restores their original state.
 
 ## Which Windows versions are supported?
 Windows 10 and Windows 11 (64-bit). The interface is available in Turkish, English, Russian and Chinese.
@@ -42,10 +42,10 @@ Open *Apps & features* in Windows, choose **ZeroTick Optimizer** and uninstall. 
 Only from [zerotick.app](https://zerotick.app). Compare the SHA-256 with the value in the [README](../README.md#verify-your-download) or check the file on VirusTotal.
 
 ## Is the source code available?
-No. The application is closed source. This repository holds documentation, screenshots, release information and the public issue tracker.
+ZeroTick is proprietary software and its source code is not published. This repository holds documentation, screenshots, release information and the public issue tracker.
 
-## Was it made with AI?
-Yes, partly. ZeroTick is built by one developer with the help of AI tools. The settings in it are ones the developer has used, researched, checked for safety and tested personally, and each is listed with a tooltip so you can judge it yourself.
+## Who develops ZeroTick?
+ZeroTick is made by one developer, who also uses AI tools in development. The developer has used, researched, checked for safety and personally tested the settings in it. Each one is listed with a tooltip that says what it changes.
 
 ## How do I get help?
 Use [Discussions](https://github.com/zerotickapp/zerotick/discussions) for questions, [Issues](https://github.com/zerotickapp/zerotick/issues/new/choose) for bugs, or email support@zerotick.app. Please do not post your license key publicly.

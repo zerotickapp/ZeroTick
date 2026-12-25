@@ -4,15 +4,15 @@
 Bir ayar değişmeden önce orijinal değeri kaydedilir ve siz uygulamadan hiçbir ayar değişmez. Her ayarın ne yaptığını araç ipucundan görebilirsiniz. Hybrid Core modu, sanallaştırmanın (WSL2, Docker) çalışmaya devam etmesi için tasarlanmıştır.
 
 ## Her şeyi geri alabilir miyim?
-Ayarlar için evet. Orijinal Windows değerleri ilk değişiklikten önce kaydedilir ve **Atomic Rollback** bunları geri yükler. Geri alma ve IFEO / QoS kaldırma araçları her modda ücretsizdir. Windows normal açılmasa bile ayarları geri yükleyebilmeniz için Güvenli Mod ile uyumlu bir kurtarma betiği (`ZeroTick_Recovery.bat`) de oluşturulur.
+Tüm ayar değişikliklerini geri alabilirsiniz. Orijinal Windows değerleri ilk değişiklikten önce kaydedilir ve **Atomic Rollback** bunları geri yükler. Geri alma ve IFEO / QoS kaldırma araçları her modda ücretsizdir. Windows normal açılmasa bile ayarları geri yükleyebilmeniz için Güvenli Mod ile uyumlu bir kurtarma betiği (`ZeroTick_Recovery.bat`) de oluşturulur.
 
-Ayar olmayan bazı işlemler geri alınamaz: kaldırılan uygulamalar (Microsoft Store'dan yeniden kurabilirsiniz), silinen geçici dosyalar, Winsock sıfırlama, DISM / SFC onarımı ve kaldırılan hayalet aygıtlar. Sürücü kurulumundan önce ZeroTick bir Sistem Geri Yükleme Noktası oluşturmayı dener.
+Geri alma ayarları kapsar. Temizlik ve onarım işlemleri kalıcıdır: kaldırılan uygulamalar (Microsoft Store'dan yeniden kurabilirsiniz), silinen geçici dosyalar, Winsock sıfırlama, DISM / SFC onarımı ve kaldırılan hayalet aygıtlar. Sürücü kurulumundan önce ZeroTick bir Sistem Geri Yükleme Noktası oluşturmayı dener.
 
 ## Anti-cheat (Vanguard, EAC, FACEIT) ile çalışır mı?
-Profiller anti-cheat'i gözeten şekilde, bu sistemlerin sık işaretlediği ayarlardan kaçınacak biçimde hazırlanmıştır. Hiçbir optimizer, üçüncü taraf bir anti-cheat'in sistemi gelecekte nasıl değerlendireceğini garanti edemez. Emin değilseniz oyunun kendi yönergelerine bakın ve en temkinli set için Hybrid Core modunu kullanın.
+Profiller anti-cheat'i gözeten şekilde, bu sistemlerin sık işaretlediği ayarlardan kaçınacak biçimde hazırlanmıştır. Her anti-cheat kendi kurallarını koyar ve değiştirebilir, bu yüzden oyunun kendi yönergelerini izleyin. En temkinli set Hybrid Core modudur.
 
-## Extreme modu bir şeyi bozar mı?
-Extreme, VBS / HVCI ve hypervisor katmanını kapatır. Bu yüzden değişikliği geri alana kadar WSL2, Docker ve diğer sanallaştırma özellikleri çalışmaz. Onlara ihtiyacınız varsa Hybrid Core modunda kalın.
+## Extreme modu neleri değiştirir?
+Extreme, en geniş hazır FPS ve Kernel ayar setini uygular, VBS / HVCI ile hypervisor katmanını kapatır. WSL2, Docker ve diğer sanallaştırma özellikleri bu katmana ihtiyaç duyar; bunları kullanıyorsanız Hybrid Core'u seçin. Geri alma, ikisini de eski hâline döndürür.
 
 ## Hangi Windows sürümleri destekleniyor?
 Windows 10 ve Windows 11 (64 bit). Arayüz Türkçe, İngilizce, Rusça ve Çince olarak kullanılabilir.
@@ -42,10 +42,10 @@ Windows'ta *Uygulamalar ve özellikler* bölümünü açın, **ZeroTick Optimize
 Yalnızca [zerotick.app](https://zerotick.app) adresinden. SHA-256 değerini [README](../README.tr.md#indirmeyi-doğrula) içindeki değerle karşılaştırın ya da dosyayı VirusTotal'da kontrol edin.
 
 ## Kaynak kodu açık mı?
-Hayır. Uygulama kapalı kaynaklıdır. Bu depo belgeler, ekran görüntüleri, sürüm bilgileri ve herkese açık issue takibi içindir.
+ZeroTick tescilli bir yazılımdır ve kaynak kodu yayınlanmaz. Bu depo belgeler, ekran görüntüleri, sürüm bilgileri ve herkese açık issue takibi içindir.
 
-## Yapay zeka ile mi yapıldı?
-Kısmen evet. ZeroTick tek bir geliştirici tarafından yapay zeka araçlarının yardımıyla geliştirildi. İçindeki ayarlar geliştiricinin kendi kullandığı, araştırdığı, güvenliğini denetlediği ve test ettiği ayarlardır, her biri araç ipucuyla listelenir ve kendiniz değerlendirebilirsiniz.
+## ZeroTick'i kim geliştiriyor?
+ZeroTick'i tek bir geliştirici yapıyor ve geliştirme sırasında yapay zeka araçlarından da yararlanıyor. İçindeki ayarlar geliştiricinin kendi kullandığı, araştırdığı, güvenliğini denetlediği ve test ettiği ayarlardır. Her birinin araç ipucu neyi değiştirdiğini söyler.
 
 ## Nasıl yardım alırım?
 Sorular için [Tartışmalar](https://github.com/zerotickapp/zerotick/discussions), hatalar için [Issues](https://github.com/zerotickapp/zerotick/issues/new/choose), ya da support@zerotick.app adresine e-posta. Lisans anahtarınızı lütfen herkese açık yerlerde paylaşmayın.
