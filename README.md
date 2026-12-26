@@ -91,10 +91,10 @@ Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 Release **7.4.0** (Build 7.4.0.0, 6.01 MB):
 
 ```
-C8A5749F6EC525841B8AA70E5311847C85BDF1C9A4A3128F41EE53FC2F84F315
+66C02243C0719315470AC8095200E0C709D1C3824C3BEA4761D8FFEE55214E72
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/c8a5749f6ec525841b8aa70e5311847c85bdf1c9a4a3128f41ee53fc2f84f315). The installer does not carry a code-signing certificate yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. A matching hash confirms that you have the original file. If it differs, delete the file, download it again from zerotick.app and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/66c02243c0719315470ac8095200e0c709d1c3824c3bea4761d8ffee55214e72). The installer does not carry a code-signing certificate yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. A matching hash confirms that you have the original file. If it differs, delete the file, download it again from zerotick.app and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## Guides
 

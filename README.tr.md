@@ -93,10 +93,10 @@ Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 Sürüm **7.4.0** (Build 7.4.0.0, 6,01 MB):
 
 ```
-C8A5749F6EC525841B8AA70E5311847C85BDF1C9A4A3128F41EE53FC2F84F315
+66C02243C0719315470AC8095200E0C709D1C3824C3BEA4761D8FFEE55214E72
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/c8a5749f6ec525841b8aa70e5311847c85bdf1c9a4a3128f41ee53fc2f84f315) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/66c02243c0719315470ac8095200e0c709d1c3824c3bea4761d8ffee55214e72) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Rehberler
 

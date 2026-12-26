@@ -7,6 +7,7 @@ All notable changes to the public releases of ZeroTick Optimizer. The installer 
 - For existing installs, this update turns both options on once, even if you had turned them off before, and shows a notification when it does.
 - If you uninstall ZeroTick but keep your data, automatic start comes back on after a reinstall only if it was on.
 - There is a small hidden surprise in the app.
+- The installer was rebuilt on the same day under the same version number: the hidden surprise now also works when Smart Game Mode sees a game running in the background.
 
 ## 7.3.5 (2026-12-25)
 - Setup runs only its own copy of the measurement tool, from a folder that only administrators can change. If some files cannot be deleted during uninstall, the uninstaller lists them.
