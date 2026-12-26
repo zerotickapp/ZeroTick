@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: ZeroTick version
-      placeholder: "7.3.5"
+      placeholder: "7.4.0"
     validations:
       required: true
   - type: input
