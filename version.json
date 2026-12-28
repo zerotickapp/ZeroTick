@@ -1,8 +1,8 @@
 {
-  "version": "7.4.0",
-  "build": "7.4.0.0",
+  "version": "7.4.2",
+  "build": "7.4.2.0",
   "installerName": "ZeroTick_Optimizer_Setup.exe",
-  "installerSize": "6.01 MB",
-  "sha256": "66C02243C0719315470AC8095200E0C709D1C3824C3BEA4761D8FFEE55214E72",
+  "installerSize": "6.02 MB",
+  "sha256": "3CBF15AEFB144EB397EDB114B7D83877250E3CD52BEB7B99B487552B2B60D6A6",
   "downloadUrl": "https://zerotick.app/downloads/ZeroTick_Optimizer_Setup.exe"
 }

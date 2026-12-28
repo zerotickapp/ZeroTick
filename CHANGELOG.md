@@ -2,6 +2,16 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.4.2 (2026-12-28)
+- Sponsored apps: the setting now also turns off suggested app installs and Start menu suggestions for your own account, so it no longer depends only on a policy that Windows Pro does not support.
+- Classic right-click menu: on Windows 11 builds with the November 2026 update (KB5132061), ZeroTick adds the second registry entry the menu needs and removes it when you revert.
+- Restore point: a new one is created even if Windows made one in the last 24 hours. The Windows limit is lifted only while ZeroTick creates its own point, then put back.
+- Turning off PCIe and USB power saving now also covers USB 3 link power management, on PCs that have this setting.
+- The RAM speed check compares the speed your modules report with the speed they run at. DDR3 and soldered laptop memory no longer get a wrong XMP warning.
+- If you turned off staying in the tray, a first start that is cut short no longer turns it back on.
+- ZeroTick no longer writes the GPU Priority value, because Windows does not use it. A backup of it from an earlier build can still be reverted.
+- After updating, sponsored apps, the classic right-click menu and USB power saving can show as not applied if you had applied them before. Press Apply once to add the new part.
+
 ## 7.4.0 (2026-12-26)
 - ZeroTick starts in the background when you sign in to Windows and keeps running in the system tray when you close the window. You can turn both off in Settings.
 - For existing installs, this update turns both options on once, even if you had turned them off before, and shows a notification when it does.

@@ -8,7 +8,7 @@
 Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici, Smart Game Mode ve Koruma Modu. Ayarların orijinal değerleri önce kaydedilir, tek tıkla geri dönebilirsiniz.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.4.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.4.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -90,13 +90,13 @@ Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTic
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.4.0** (Build 7.4.0.0, 6,01 MB):
+Sürüm **7.4.2** (Build 7.4.2.0, 6,02 MB):
 
 ```
-66C02243C0719315470AC8095200E0C709D1C3824C3BEA4761D8FFEE55214E72
+3CBF15AEFB144EB397EDB114B7D83877250E3CD52BEB7B99B487552B2B60D6A6
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/66c02243c0719315470ac8095200e0c709d1c3824c3bea4761d8ffee55214e72) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/3cbf15aefb144eb397edb114b7d83877250e3cd52beb7b99b487552b2b60d6a6) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Rehberler
 

@@ -8,7 +8,7 @@
 Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-RAM cleaner, Smart Game Mode and Guard Mode. Original setting values are saved first, so you can go back in one click.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Version](https://img.shields.io/badge/version-7.4.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.4.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -88,13 +88,13 @@ Compare the SHA-256 of the file you downloaded with the value below.
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Release **7.4.0** (Build 7.4.0.0, 6.01 MB):
+Release **7.4.2** (Build 7.4.2.0, 6.02 MB):
 
 ```
-66C02243C0719315470AC8095200E0C709D1C3824C3BEA4761D8FFEE55214E72
+3CBF15AEFB144EB397EDB114B7D83877250E3CD52BEB7B99B487552B2B60D6A6
 ```
 
-You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/66c02243c0719315470ac8095200e0c709d1c3824c3bea4761d8ffee55214e72). The installer does not carry a code-signing certificate yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. A matching hash confirms that you have the original file. If it differs, delete the file, download it again from zerotick.app and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
+You can also check the file on [VirusTotal](https://www.virustotal.com/gui/file/3cbf15aefb144eb397edb114b7d83877250e3cd52beb7b99b487552b2b60d6a6). The installer does not carry a code-signing certificate yet, so Windows SmartScreen may show an "Unknown publisher" notice on first run. A matching hash confirms that you have the original file. If it differs, delete the file, download it again from zerotick.app and [tell us](SECURITY.md). The latest hash is always in [`version.json`](version.json).
 
 ## Guides
 
