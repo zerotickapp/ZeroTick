@@ -64,7 +64,7 @@ Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın ta
 |---|---|---|
 | ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.jpg) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.jpg) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.jpg) |
 
-| Sürücüler | Oyun | ZeroMem |
+| Sürücüler | Oyun * | ZeroMem |
 |---|---|---|
 | ![Sürücüler](docs/screenshots/tr/05_drivers.jpg) | ![Oyun](docs/screenshots/tr/06_gaming.jpg) | ![ZeroMem](docs/screenshots/tr/08_zeromem.jpg) |
 
