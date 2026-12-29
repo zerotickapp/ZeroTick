@@ -2,6 +2,16 @@
 
 All notable changes to the public releases of ZeroTick Optimizer. The installer is only distributed from [zerotick.app](https://zerotick.app).
 
+## 7.5.0 (2026-12-30)
+- Seven basic settings can be applied without a license: background game recording, windowed game optimization (Windows 11), Game Mode, update sharing, sponsored apps, the Sticky Keys shortcut and the taskbar Widgets. ZeroTick can also create a restore point first.
+- The free package names each setting it is about to change and asks you to confirm. Undo package changes puts back the settings it changed.
+- If your selection has both free and licensed settings, ZeroTick applies the free ones and tells you how many need a license.
+- Per-game settings have a new card in the Game tab: pick a game, see which of the four settings are on, and switch them one by one.
+- With a license, the Simple view shows a button when a monitor runs below its top refresh rate. If you do not confirm the new rate within 15 seconds, the old one comes back. Guard Mode no longer raises the rate by itself.
+- Turning the Sticky Keys shortcut off or back on takes effect at once, without signing out of Windows.
+- The list for removing preinstalled apps shows each app's own icon.
+- After updating, the Simple view packages can show as not applied, because they now also turn off the taskbar Widgets and the Sticky Keys shortcut. Press Apply once to add them.
+
 ## 7.4.2 (2026-12-28)
 - Sponsored apps: the setting now also turns off suggested app installs and Start menu suggestions for your own account, so it no longer depends only on a policy that Windows Pro does not support.
 - Classic right-click menu: on Windows 11 builds with the November 2026 update (KB5132061), ZeroTick adds the second registry entry the menu needs and removes it when you revert.

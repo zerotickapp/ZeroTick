@@ -8,7 +8,7 @@
 Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici, Smart Game Mode ve Koruma Modu. Ayarların orijinal değerleri önce kaydedilir, tek tıkla geri dönebilirsiniz.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
-[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.4.2-1f6feb?style=for-the-badge)](CHANGELOG.md)
+[![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.5.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
 [![Platform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078d4?style=for-the-badge&logo=windows&logoColor=white)](https://zerotick.app)
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
@@ -37,7 +37,7 @@ ZeroTick, üç fikir üzerine kurulu bir Windows optimizasyon programıdır:
 | **Atomic Rollback** | Kayıt defteri, servis, zamanlanmış görev, güç planı, ağ/DNS ve BCDEdit değişiklikleri kaydedilir ve doğrulanmış yedeklerden geri yüklenir. `ZeroTick_Recovery.bat` Güvenli Mod'dan da çalışır. |
 | **79 incelenebilir ayar** | 29 FPS ve Kernel, 43 Gizlilik ve Debloat, 7 GPU ve Ekran ayarı. Üç mod altında toplanır: `Hybrid Core`, `Custom Matrix` ve `Extreme`. |
 | **ZeroMem** | Standby listesini yalnızca standby belleği yüksek ve boş RAM düşükken temizler, çalışan oyunların çalışma kümelerine dokunmaz. Canlı 0,50 ms timer kilidi ve bellek geçmişi grafiği içerir. |
-| **Smart Game Mode** | Ön plan önceliği, anti-cheat'i gözeten işleyiş (Vanguard, EAC, FACEIT) ve arka plan uygulamaları için EcoQoS. Bilgisayarınızdaki yüklü oyunları algılar. |
+| **Smart Game Mode** | Ön plan önceliği, anti-cheat'i gözeten işleyiş (Vanguard, EAC, FACEIT) ve arka plan uygulamaları için EcoQoS. Bilgisayarınızdaki yüklü oyunları algılar. Oyuna özel dört ayar (işlemci önceliği, ekran kartı, tam ekran iyileştirmesi, ağ önceliği) her oyun için tek yerden açılıp kapanır. |
 | **Koruma Modu** | Windows'un ya da başka bir programın geri çevirdiği ayarları 20 dakikada bir (oyun sırasında asla) denetler ve yeniden uygular. VBS ve hypervisor için yalnızca bildirim gösterir. |
 | **Oyun Benchmark** | Intel PresentMon ile (salt okunur ETW, oyuna enjeksiyon yok) ortalama FPS, %1 ve %0,1 low FPS ile kare sürelerini ölçer. Önce ve Sonra ölçümünü karşılaştırır, JSON veya PNG kart olarak dışa aktarır. |
 | **Araçlar ve Bakım** | Disk temizliği, başlangıç yöneticisi, DISM / SFC onarımı, seçmeli UWP kaldırma, dosya kilidi çözücü, ayar sapması kontrolü, özel DNS, disk ve pil sağlığı, 30 günlük kararlılık geçmişi ve sistem raporu. |
@@ -56,7 +56,7 @@ ZeroTick, üç fikir üzerine kurulu bir Windows optimizasyon programıdır:
 
 ### Ücretsiz önizleme ve lisans
 
-Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, standby belleği elle temizleyebilir, oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Tek seferlik ömür boyu lisans (₺199,99, 1 PC) ayarları uygulamayı ve otomasyon özelliklerini açar: Smart Game Mode, Koruma Modu, timer kilidi ve otomatik standby izleyicisi. [Fiyatlandırma](https://zerotick.app/tr/pricing) ve [iade koşulları](https://zerotick.app/tr/refunds) sayfalarına bakın.
+Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, standby belleği elle temizleyebilir, oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Yedi temel ayar da ücretsiz uygulanır: arka plan oyun kaydı, pencereli oyun iyileştirmesi (Windows 11), Oyun Modu, güncelleme paylaşımı, sponsorlu uygulamalar, Yapışkan Tuşlar kısayolu ve görev çubuğu Widgets. Tek seferlik ömür boyu lisans (₺199,99, 1 PC) diğer ayarları uygulamayı ve otomasyon özelliklerini açar: Smart Game Mode, Koruma Modu, timer kilidi ve otomatik standby izleyicisi. [Fiyatlandırma](https://zerotick.app/tr/pricing) ve [iade koşulları](https://zerotick.app/tr/refunds) sayfalarına bakın.
 
 ## Ekran görüntüleri
 
@@ -90,13 +90,13 @@ Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTic
 Get-FileHash .\ZeroTick_Optimizer_Setup.exe -Algorithm SHA256
 ```
 
-Sürüm **7.4.2** (Build 7.4.2.0, 6,02 MB):
+Sürüm **7.5.0** (Build 7.5.0.0, 5,79 MB):
 
 ```
-3CBF15AEFB144EB397EDB114B7D83877250E3CD52BEB7B99B487552B2B60D6A6
+1F70ECA5B85ECC3E68F5A8315C6027877E12CD42FB9AFE9BC1F979642B708643
 ```
 
-Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/3cbf15aefb144eb397edb114b7d83877250e3cd52beb7b99b487552b2b60d6a6) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
+Dosyayı [VirusTotal](https://www.virustotal.com/gui/file/1f70eca5b85ecc3e68f5a8315c6027877e12cd42fb9afe9bc1f979642b708643) üzerinde de kontrol edebilirsiniz. Kurulum dosyasında henüz kod imzalama sertifikası yoktur, bu yüzden Windows SmartScreen ilk çalıştırmada "Bilinmeyen yayıncı" bildirimi gösterebilir. Hash aynıysa elinizdeki dosya özgündür. Farklıysa dosyayı silin, zerotick.app'ten yeniden indirin ve [bize bildirin](SECURITY.md). Güncel hash her zaman [`version.json`](version.json) dosyasındadır.
 
 ## Rehberler
 
