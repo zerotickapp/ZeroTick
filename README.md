@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="docs/icon.png" width="110" alt="ZeroTick Optimizer logo">
+<img src="docs/icon.png" width="96" alt="ZeroTick Optimizer logo">
 
 # ZeroTick Optimizer
 
-**Windows 10 / 11 gaming and low-latency optimizer that measures, backs up and rolls back.**
-Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-RAM cleaner, Smart Game Mode and Guard Mode. Original setting values are saved first, so you can go back in one click.
+**Measure your game, tune Windows, go back whenever you want.**<br>
+79 settings you can read before applying. Original values are saved first and rollback is always free.
 
 [![Website](https://img.shields.io/badge/website-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
 [![Version](https://img.shields.io/badge/version-7.5.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
@@ -13,21 +13,77 @@ Kernel and scheduler tuning, a 0.50 ms timer, GPU settings, the ZeroMem standby-
 [![Rollback](https://img.shields.io/badge/rollback-always%20free-28d296?style=for-the-badge)](docs/FAQ.md#can-i-undo-everything)
 [![Languages](https://img.shields.io/badge/languages-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
 
-[**Download**](https://zerotick.app) · [Features](#features) · [Screenshots](#screenshots) · [Verify your download](#verify-your-download) · [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md) · [Türkçe](README.tr.md)
-
-<img src="docs/screenshots/en/00_simple_view.webp" alt="ZeroTick Optimizer Simple view with Balanced and Maximum packages" width="860">
+[**Download**](https://zerotick.app) · [Quick start](#quick-start) · [Why games stutter](#why-games-stutter) · [Features](#features) · [Undo](#undo-your-changes) · [Verify your download](#verify-your-download) · [FAQ](docs/FAQ.md) · [Changelog](CHANGELOG.md) · [Türkçe](README.tr.md)
 
 </div>
 
-> This repository is the public home of ZeroTick Optimizer: documentation, screenshots, release information and support. ZeroTick is proprietary software and is distributed only from [zerotick.app](https://zerotick.app).
+![A tour through ZeroTick: Simple view, Dashboard, FPS and Kernel, Privacy and Debloat, GPU and Display, Drivers, Gaming, ZeroMem and Tools](docs/screenshots/en/tour.webp)
 
-## Why ZeroTick
+<div align="center"><sub>Recorded from the interactive preview on <a href="https://zerotick.app/en/">zerotick.app</a> with sample data.</sub></div>
 
-ZeroTick is a Windows optimizer built around three ideas:
+<details>
+<summary><b>More screenshots</b> (click to show them)</summary>
 
-- **You see every change before it is applied.** Each of the 79 settings has a tooltip that says exactly what it touches, and nothing changes until you apply it.
-- **You can go back.** Original values are saved before a setting is written, and the rollback tools stay free in every mode. A Safe Mode compatible recovery script is created too. The FAQ explains [what rollback covers](docs/FAQ.md#can-i-undo-everything).
-- **It respects your setup.** Profiles take your hardware into account, defaults are anti-cheat aware, and the Hybrid profile keeps WSL2 and Docker working.
+These come from the interactive preview on [zerotick.app](https://zerotick.app/en/) and show sample data. You can click through every tab there without installing anything.
+
+| Privacy & Debloat | Drivers |
+|---|---|
+| ![Privacy & Debloat](docs/screenshots/en/03_privacy_debloat.webp) | ![Drivers](docs/screenshots/en/05_drivers.webp) |
+
+| Game Benchmark | ZeroMem |
+|---|---|
+| ![Game Benchmark](docs/screenshots/en/07_game_benchmark.webp) | ![ZeroMem](docs/screenshots/en/08_zeromem.webp) |
+
+Screenshots of the installed app (Turkish) are in the [Turkish README](README.tr.md#ekran-görüntüleri).
+
+</details>
+
+---
+
+ZeroTick is a gaming and low-latency optimizer for Windows 10 and 11. It tunes kernel, scheduler, GPU and privacy settings, cleans standby memory, watches for your games and measures FPS and 1% lows, so you can compare before and after on your own PC.
+
+- **You see every change before it is applied.** Each setting has a tooltip that says what it touches.
+- **You can go back.** A setting's original value is saved before it is written.
+- **You measure the result yourself.** The built-in benchmark records average FPS, 1% and 0.1% lows and frame times.
+- **It respects your setup.** Profiles take your hardware into account, and the Hybrid Core mode keeps WSL2 and Docker working.
+
+> [!NOTE]
+> **Original values are saved before the first change, and the rollback tools stay free in every mode.**
+
+---
+
+## Quick start
+
+1. Download `ZeroTick_Optimizer_Setup.exe` from **[zerotick.app](https://zerotick.app)**, the only official source.
+2. [Verify the hash](#verify-your-download).
+3. Run the installer.
+
+## First run
+
+1. ZeroTick opens on the **Simple view**: a health score and two packages.
+2. Pick **Balanced** (keeps your Windows power plan) or **Maximum** (performance power plan) and apply it. The free preview applies the seven [basic settings](#free-preview-and-license); the rest need a license.
+3. Restart Windows if ZeroTick asks for it.
+4. Play, then compare a **Before** and an **After** run in the game benchmark.
+5. Not what you wanted? [Undo your changes](#undo-your-changes).
+
+## Why games stutter
+
+### Memory fills up with cached data
+Windows keeps recently used files in standby memory. When it is large and free RAM is low, ZeroMem purges the standby list and leaves the working sets of running games alone.
+
+### Background apps compete with the game
+Browsers, launchers and services wake up while you play. Smart Game Mode gives the game foreground priority and puts background apps into EcoQoS.
+
+### The system timer is coarse
+ZeroMem can hold the Windows timer at 0.50 ms and shows the live value.
+
+### Capture and telemetry keep running
+Background game recording, update sharing and telemetry settings are listed one by one, so you switch off what you do not use.
+
+### Updates switch things back
+Guard Mode checks every 20 minutes, never during a game, and applies reverted settings again.
+
+---
 
 ## Features
 
@@ -58,27 +114,29 @@ ZeroTick is a Windows optimizer built around three ideas:
 
 One installer covers everything. The free preview lets you review all 79 settings, run the 29 diagnostic, measurement and maintenance tools, clean standby memory by hand, run the game benchmark and use every rollback tool. It also applies seven basic settings: background game recording, windowed game optimization (Windows 11), Game Mode, update sharing, sponsored apps, the Sticky Keys shortcut and the taskbar Widgets. A one-time lifetime license (US$4.99, 1 PC, taxes may apply) unlocks applying the other settings and the automation features: Smart Game Mode, Guard Mode, the timer lock and the automatic standby watcher. See [pricing](https://zerotick.app/pricing) and [refund terms](https://zerotick.app/refunds).
 
-## Screenshots
+---
 
-These come from the interactive preview on [zerotick.app](https://zerotick.app/en/) and show sample data. You can click through every tab there without installing anything.
+## Undo your changes
 
-| Privacy & Debloat | Drivers |
+| What you want | What to use |
 |---|---|
-| ![Privacy & Debloat](docs/screenshots/en/03_privacy_debloat.webp) | ![Drivers](docs/screenshots/en/05_drivers.webp) |
+| Undo a Simple view package | **Undo package changes** on the Simple view |
+| Restore registry, service, task, power-plan, network and boot settings | **Atomic Rollback** |
+| Windows does not start normally | `ZeroTick_Recovery.bat`, which works from Safe Mode |
 
-| Game Benchmark | ZeroMem |
-|---|---|
-| ![Game Benchmark](docs/screenshots/en/07_game_benchmark.webp) | ![ZeroMem](docs/screenshots/en/08_zeromem.webp) |
+Rollback covers settings. Cleanup and repair actions are permanent, such as removed apps and deleted temporary files. See [what rollback covers](docs/FAQ.md#can-i-undo-everything).
 
-Screenshots of the installed app (Turkish) are in the [Turkish README](README.tr.md#ekran-görüntüleri).
+---
 
-## Get ZeroTick
+## Requirements
 
-1. Download the installer from **[zerotick.app](https://zerotick.app)**, the only official source.
-2. [Verify the hash](#verify-your-download).
-3. Run `ZeroTick_Optimizer_Setup.exe`.
+- Windows 10 or 11, 64-bit
+- Administrator rights
+- Internet connection for license activation and updates
 
-To remove it, open *Apps & features* in Windows and uninstall **ZeroTick Optimizer**. Run Atomic Rollback first if you want your original settings back.
+To remove ZeroTick, open *Apps & features* in Windows and uninstall **ZeroTick Optimizer**. Run Atomic Rollback first if you want your original settings back.
+
+---
 
 ## Verify your download
 
@@ -125,3 +183,7 @@ ZeroTick bundles the Intel-signed open-source [PresentMon](https://github.com/Ga
 ## License
 
 All rights reserved. See [LICENSE](LICENSE) and the [terms](https://zerotick.app/terms).
+
+---
+
+> This repository is the public home of ZeroTick Optimizer: documentation, screenshots, release information and support. ZeroTick is proprietary software and is distributed only from [zerotick.app](https://zerotick.app).

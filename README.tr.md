@@ -1,11 +1,11 @@
 <div align="center">
 
-<img src="docs/icon.png" width="110" alt="ZeroTick Optimizer logosu">
+<img src="docs/icon.png" width="96" alt="ZeroTick Optimizer logosu">
 
 # ZeroTick Optimizer
 
-**Windows 10 / 11 için ölçen, yedekleyen ve geri alabilen oyun ve düşük gecikme optimizasyon aracı.**
-Çekirdek ve zamanlayıcı ayarları, 0,50 ms timer, GPU ayarları, ZeroMem Standby RAM temizleyici, Smart Game Mode ve Koruma Modu. Ayarların orijinal değerleri önce kaydedilir, tek tıkla geri dönebilirsiniz.
+**Oyununu ölç, Windows'u ayarla, istediğinde geri dön.**<br>
+Uygulamadan önce okuyabileceğin 79 ayar. Orijinal değerler önce kaydedilir, geri alma her zaman ücretsizdir.
 
 [![Web sitesi](https://img.shields.io/badge/site-zerotick.app-28d296?style=for-the-badge)](https://zerotick.app)
 [![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-7.5.0-1f6feb?style=for-the-badge)](CHANGELOG.md)
@@ -13,21 +13,79 @@
 [![Geri alma](https://img.shields.io/badge/geri%20alma-her%20zaman%20%C3%BCcretsiz-28d296?style=for-the-badge)](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim)
 [![Diller](https://img.shields.io/badge/diller-TR%20%7C%20EN%20%7C%20RU%20%7C%20ZH-8b5cf6?style=for-the-badge)](https://zerotick.app)
 
-[**İndir**](https://zerotick.app) · [Özellikler](#özellikler) · [Ekran görüntüleri](#ekran-görüntüleri) · [İndirmeyi doğrula](#indirmeyi-doğrula) · [SSS](docs/FAQ.tr.md) · [Değişiklikler](CHANGELOG.md) · [English](README.md)
-
-<img src="docs/screenshots/tr/01_dashboard.jpg" alt="ZeroTick Optimizer ana panel" width="860">
+[**İndir**](https://zerotick.app) · [Hızlı başlangıç](#hızlı-başlangıç) · [Oyunlar neden takılır](#oyunlar-neden-takılır) · [Özellikler](#özellikler) · [Geri alma](#değişiklikleri-geri-alma) · [İndirmeyi doğrula](#indirmeyi-doğrula) · [SSS](docs/FAQ.tr.md) · [Değişiklikler](CHANGELOG.md) · [English](README.md)
 
 </div>
 
-> Bu depo ZeroTick Optimizer'ın herkese açık ana sayfasıdır: belgeler, ekran görüntüleri, sürüm bilgileri ve destek. ZeroTick tescilli bir yazılımdır ve yalnızca [zerotick.app](https://zerotick.app) üzerinden dağıtılır.
+![ZeroTick turu: Basit görünüm, Ana panel, FPS ve Kernel, Gizlilik ve Debloat, GPU ve Ekran, Sürücüler, Oyun, ZeroMem ve Araçlar](docs/screenshots/tr/tour.webp)
 
-## Neden ZeroTick
+<div align="center"><sub><a href="https://zerotick.app/tr/">zerotick.app</a> üzerindeki etkileşimli önizlemeden kaydedildi, örnek veri gösterir.</sub></div>
 
-ZeroTick, üç fikir üzerine kurulu bir Windows optimizasyon programıdır:
+<details>
+<summary><b>Diğer ekran görüntüleri</b> (görmek için tıklayın)</summary>
 
-- **Uygulanmadan önce her değişikliği görürsünüz.** 79 ayarın her birinin araç ipucu, neye dokunduğunu söyler. Siz uygulamadan hiçbir şey değişmez.
-- **Geri dönebilirsiniz.** Bir ayar yazılmadan önce orijinal değeri kaydedilir ve geri alma araçları her modda ücretsizdir. Güvenli Mod ile uyumlu bir kurtarma betiği de oluşturulur. Geri almanın neleri kapsadığı [SSS'de açıklanır](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim).
-- **Sisteminize saygı duyar.** Profiller donanımınızı dikkate alır, varsayılanlar anti-cheat'i gözetir ve Hybrid profil WSL2 ile Docker'ın çalışmasını korur.
+| FPS ve Kernel | Gizlilik ve Debloat | GPU ve Ekran |
+|---|---|---|
+| ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.jpg) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.jpg) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.jpg) |
+
+| Sürücüler | Oyun * | ZeroMem |
+|---|---|---|
+| ![Sürücüler](docs/screenshots/tr/05_drivers.jpg) | ![Oyun](docs/screenshots/tr/06_gaming.jpg) | ![ZeroMem](docs/screenshots/tr/08_zeromem.jpg) |
+
+| Araçlar ve Bakım | Basit görünüm * | Oyun Benchmark * |
+|---|---|---|
+| ![Araçlar ve Bakım](docs/screenshots/tr/09_tools.jpg) | ![Basit görünüm](docs/screenshots/tr/00_simple_view.webp) | ![Oyun Benchmark](docs/screenshots/tr/07_game_benchmark.webp) |
+
+\* Sitedeki etkileşimli önizlemeden alındı, örnek veri gösterir.
+
+</details>
+
+---
+
+ZeroTick, Windows 10 ve 11 için oyun ve düşük gecikme optimizasyon programıdır. Çekirdek, zamanlayıcı, GPU ve gizlilik ayarlarını düzenler, standby belleği temizler, oyunlarınızı algılar ve FPS ile %1 low değerlerini ölçer; böylece önceki ve sonraki durumu kendi bilgisayarınızda karşılaştırırsınız.
+
+- **Her değişikliği uygulanmadan önce görürsünüz.** Her ayarın araç ipucu neye dokunduğunu söyler.
+- **Geri dönebilirsiniz.** Bir ayar yazılmadan önce orijinal değeri kaydedilir.
+- **Sonucu kendiniz ölçersiniz.** Yerleşik benchmark ortalama FPS, %1 ve %0,1 low ile kare sürelerini kaydeder.
+- **Sisteminize saygı duyar.** Profiller donanımınızı dikkate alır, Hybrid Core modu WSL2 ile Docker'ın çalışmasını korur.
+
+> [!NOTE]
+> **Orijinal değerler ilk değişiklikten önce kaydedilir ve geri alma araçları her modda ücretsizdir.**
+
+---
+
+## Hızlı başlangıç
+
+1. `ZeroTick_Optimizer_Setup.exe` dosyasını tek resmi kaynak olan **[zerotick.app](https://zerotick.app)** adresinden indirin.
+2. [Hash'i doğrulayın](#indirmeyi-doğrula).
+3. Kurulum dosyasını çalıştırın.
+
+## İlk açılış
+
+1. ZeroTick **Basit görünüm** ile açılır: sağlık puanı ve iki paket.
+2. **Dengeli** (Windows güç planınızı korur) ya da **Maksimum** (performans güç planı) paketini seçip uygulayın. Ücretsiz önizleme yedi [temel ayarı](#ücretsiz-önizleme-ve-lisans) uygular; diğerleri lisans ister.
+3. ZeroTick isterse Windows'u yeniden başlatın.
+4. Oyununuzu oynayın, ardından benchmark'ta **Önce** ve **Sonra** ölçümünü karşılaştırın.
+5. İstediğiniz gibi olmadıysa [değişiklikleri geri alın](#değişiklikleri-geri-alma).
+
+## Oyunlar neden takılır
+
+### Bellek önbellekle dolar
+Windows yakın zamanda kullanılan dosyaları standby bellekte tutar. Standby yüksek ve boş RAM düşük olduğunda ZeroMem bu listeyi temizler, çalışan oyunların belleğine dokunmaz.
+
+### Arka plan uygulamaları oyunla yarışır
+Tarayıcılar, launcher'lar ve servisler siz oynarken uyanır. Smart Game Mode oyuna ön plan önceliği verir, arka plan uygulamalarını EcoQoS'a alır.
+
+### Sistem zamanlayıcısı kaba kalır
+ZeroMem, Windows timer'ını 0,50 ms'de tutabilir ve canlı değeri gösterir.
+
+### Kayıt ve telemetri arka planda çalışır
+Arka plan oyun kaydı, güncelleme paylaşımı ve telemetri ayarları tek tek listelenir; kullanmadığınızı kapatırsınız.
+
+### Güncellemeler ayarları geri çevirir
+Koruma Modu 20 dakikada bir, oyun sırasında asla, denetler ve geri çevrilen ayarları yeniden uygular.
+
+---
 
 ## Özellikler
 
@@ -58,29 +116,29 @@ ZeroTick, üç fikir üzerine kurulu bir Windows optimizasyon programıdır:
 
 Tek bir kurulum dosyası her şeyi kapsar. Ücretsiz önizleme ile 79 ayarın tamamını inceleyebilir, 29 teşhis, ölçüm ve bakım aracını kullanabilir, standby belleği elle temizleyebilir, oyun benchmark'ını çalıştırabilir, tüm geri alma araçlarından yararlanabilirsiniz. Yedi temel ayar da ücretsiz uygulanır: arka plan oyun kaydı, pencereli oyun iyileştirmesi (Windows 11), Oyun Modu, güncelleme paylaşımı, sponsorlu uygulamalar, Yapışkan Tuşlar kısayolu ve görev çubuğu Widgets. Tek seferlik ömür boyu lisans (₺199,99, 1 PC) diğer ayarları uygulamayı ve otomasyon özelliklerini açar: Smart Game Mode, Koruma Modu, timer kilidi ve otomatik standby izleyicisi. [Fiyatlandırma](https://zerotick.app/tr/pricing) ve [iade koşulları](https://zerotick.app/tr/refunds) sayfalarına bakın.
 
-## Ekran görüntüleri
+---
 
-| FPS ve Kernel | Gizlilik ve Debloat | GPU ve Ekran |
-|---|---|---|
-| ![FPS ve Kernel](docs/screenshots/tr/02_fps_kernel.jpg) | ![Gizlilik ve Debloat](docs/screenshots/tr/03_privacy_debloat.jpg) | ![GPU ve Ekran](docs/screenshots/tr/04_gpu_display.jpg) |
+## Değişiklikleri geri alma
 
-| Sürücüler | Oyun * | ZeroMem |
-|---|---|---|
-| ![Sürücüler](docs/screenshots/tr/05_drivers.jpg) | ![Oyun](docs/screenshots/tr/06_gaming.jpg) | ![ZeroMem](docs/screenshots/tr/08_zeromem.jpg) |
+| Ne istiyorsunuz | Ne kullanırsınız |
+|---|---|
+| Basit görünüm paketini geri almak | Basit görünümdeki **Paketi geri al** düğmesi |
+| Kayıt defteri, servis, görev, güç planı, ağ ve açılış ayarlarını geri yüklemek | **Atomic Rollback** |
+| Windows normal açılmıyor | Güvenli Mod'dan da çalışan `ZeroTick_Recovery.bat` |
 
-| Araçlar ve Bakım | Basit görünüm * | Oyun Benchmark * |
-|---|---|---|
-| ![Araçlar ve Bakım](docs/screenshots/tr/09_tools.jpg) | ![Basit görünüm](docs/screenshots/tr/00_simple_view.webp) | ![Oyun Benchmark](docs/screenshots/tr/07_game_benchmark.webp) |
+Geri alma ayarları kapsar. Kaldırılan uygulamalar ve silinen geçici dosyalar gibi temizlik ve onarım işlemleri kalıcıdır. [Geri almanın neleri kapsadığına](docs/FAQ.tr.md#her-şeyi-geri-alabilir-miyim) bakın.
 
-\* Sitedeki etkileşimli önizlemeden alındı, örnek veri gösterir.
+---
 
-## ZeroTick'i edinin
+## Gereksinimler
 
-1. Kurulum dosyasını **[zerotick.app](https://zerotick.app)** adresinden indirin, tek resmi kaynak burasıdır.
-2. [Hash'i doğrulayın](#indirmeyi-doğrula).
-3. `ZeroTick_Optimizer_Setup.exe` dosyasını çalıştırın.
+- Windows 10 veya 11, 64 bit
+- Yönetici izni
+- Lisans etkinleştirme ve güncellemeler için internet bağlantısı
 
-Kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTick Optimizer**'ı kaldırın. Orijinal ayarlarınızın geri yüklenmesini istiyorsanız önce Atomic Rollback'i kullanın.
+ZeroTick'i kaldırmak için Windows'ta *Uygulamalar ve özellikler* bölümünden **ZeroTick Optimizer**'ı kaldırın. Orijinal ayarlarınızı geri istiyorsanız önce Atomic Rollback'i kullanın.
+
+---
 
 ## İndirmeyi doğrula
 
@@ -127,3 +185,7 @@ ZeroTick, FPS ölçümü için Intel imzalı açık kaynak [PresentMon](https://
 ## Lisans
 
 Tüm hakları saklıdır. [LICENSE](LICENSE) ve [kullanım şartları](https://zerotick.app/terms) sayfasına bakın.
+
+---
+
+> Bu depo ZeroTick Optimizer'ın herkese açık ana sayfasıdır: belgeler, ekran görüntüleri, sürüm bilgileri ve destek. ZeroTick tescilli bir yazılımdır ve yalnızca [zerotick.app](https://zerotick.app) üzerinden dağıtılır.
